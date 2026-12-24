@@ -109,7 +109,7 @@ namespace JuliusSweetland.OptiKey.Static
                     realised_durations = responseText.Split('\n').ToList();
 
                     // retrieve the time of the last syllable
-                    length = (int)(1000 * Convert.ToSingle(realised_durations.ElementAt(realised_durations.Count() - 2).Split(' ').ToList().ElementAt(0)));
+                    length = (int)(1000 * Convert.ToSingle(realised_durations.ElementAt(realised_durations.Count() - 2).Split(' ').ToList().ElementAt(0), System.Globalization.CultureInfo.InvariantCulture));
                     return length;
                 }
             }

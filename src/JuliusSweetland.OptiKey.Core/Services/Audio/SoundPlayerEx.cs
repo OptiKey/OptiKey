@@ -27,6 +27,17 @@ namespace JuliusSweetland.OptiKey.Services.Audio
         public async Task PlayAsync(Action<Exception> onError)
         {
             Log.DebugFormat("Attempting to play sound asynchronously.");
+
+            // A Stop() that arrived before the previous sound started (or while it failed)
+            // leaves the token cancelled, and every later PlayAsync would then end at once
+            // with "A task was canceled". Start each sound with a fresh token.
+            if (tokenSource.IsCancellationRequested)
+            {
+                tokenSource.Dispose();
+                tokenSource = new CancellationTokenSource();
+                ct = tokenSource.Token;
+            }
+
             Finished = false;
             playingAsync = true;
 
