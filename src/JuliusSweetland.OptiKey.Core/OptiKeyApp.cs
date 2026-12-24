@@ -628,8 +628,21 @@ namespace JuliusSweetland.OptiKey
             }
             catch (ConfigurationErrorsException cee)
             {
-                Log.Warn("User settings file is corrupt and needs to be corrected. Alerting user and shutting down.");
-                string filename = ((ConfigurationErrorsException)cee.InnerException).Filename;
+                Log.Warn("User settings file is corrupt and needs to be corrected. Alerting user and shutting down.", cee);
+                // The file name is on the inner exception for a malformed user.config, but on the
+                // exception itself for a section-level error (no inner exception). Reading only the
+                // inner one crashed here with a NullReferenceException before the user saw the dialog.
+                string filename = (cee.InnerException as ConfigurationErrorsException)?.Filename ?? cee.Filename;
+                if (string.IsNullOrEmpty(filename)
+                    || !filename.EndsWith("user.config", StringComparison.OrdinalIgnoreCase))
+                {
+                    // Only ever offer to delete the per-user settings file, never the program's own config.
+                    Log.ErrorFormat("Settings error is not in a user.config file ('{0}'), so it cannot be fixed by deleting it.", filename);
+                    MessageBox.Show(cee.Message, OptiKey.Properties.Resources.CORRUPTED_SETTINGS_TITLE,
+                        MessageBoxButton.OK, MessageBoxImage.Error);
+                    Current.Shutdown();
+                    return;
+                }
 
                 if (MessageBox.Show(
                         OptiKey.Properties.Resources.CORRUPTED_SETTINGS_MESSAGE,
