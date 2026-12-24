@@ -312,6 +312,7 @@ namespace JuliusSweetland.OptiKey.Models
         public static readonly KeyValue ToggleCaseOfPreviousCharacterKey = new KeyValue(FunctionKeys.ToggleCaseOfPreviousCharacter);
         public static readonly KeyValue TranslationKey = new KeyValue(FunctionKeys.Translation);
         public static readonly KeyValue TurkishTurkeyKey = new KeyValue(FunctionKeys.TurkishTurkey);
+        public static readonly KeyValue TurkmenTurkmenistanKey = new KeyValue(FunctionKeys.TurkmenTurkmenistan);
         public static readonly KeyValue UkrainianUkraineKey = new KeyValue(FunctionKeys.UkrainianUkraine);
         public static readonly KeyValue UrduPakistanKey = new KeyValue(FunctionKeys.UrduPakistan);
         public static readonly KeyValue WebBrowsingKeyboardKey = new KeyValue(FunctionKeys.WebBrowsingKeyboard);
@@ -412,6 +413,9 @@ namespace JuliusSweetland.OptiKey.Models
                                                 .ToKeyValueCharList()
                 },
                 { Languages.TurkishTurkey, "abcçdefgğhiıjklmnoöprsştuüvyz"
+                                                .ToKeyValueCharList()
+                },
+                { Languages.TurkmenTurkmenistan, "abçdeäfghijžklmnňoöprsştuüwyýz"
                                                 .ToKeyValueCharList()
                 },
                 { Languages.UkrainianUkraine, "абвгґдеєжзиіїйклмнопрстуфхцчшщьюя"
@@ -926,6 +930,7 @@ namespace JuliusSweetland.OptiKey.Models
                     FunctionKeys.ToggleCaseOfPreviousCharacter,
                     FunctionKeys.Translation,
                     FunctionKeys.TurkishTurkey,
+                    FunctionKeys.TurkmenTurkmenistan,
                     FunctionKeys.UkrainianUkraine,
                     FunctionKeys.UrduPakistan,
                     FunctionKeys.WebBrowsingKeyboard,

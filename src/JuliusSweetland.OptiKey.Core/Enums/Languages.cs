@@ -48,6 +48,7 @@ namespace JuliusSweetland.OptiKey.Enums
         SlovakSlovakia,
         SpanishSpain,
         TurkishTurkey,
+        TurkmenTurkmenistan,
         UkrainianUkraine,
         UrduPakistan
     }
@@ -98,6 +99,7 @@ namespace JuliusSweetland.OptiKey.Enums
                 case Languages.SlovenianSlovenia: return Resources.SLOVENIAN_SLOVENIA;
                 case Languages.SpanishSpain: return Resources.SPANISH_SPAIN;
                 case Languages.TurkishTurkey: return Resources.TURKISH_TURKEY;
+                case Languages.TurkmenTurkmenistan: return Resources.TURKMEN_TURKMENISTAN;
                 case Languages.UkrainianUkraine: return Resources.UKRAINIAN_UKRAINE;
                 case Languages.UrduPakistan: return Resources.URDU_PAKISTAN;
             }
@@ -155,6 +157,7 @@ namespace JuliusSweetland.OptiKey.Enums
                 case Languages.SlovenianSlovenia: return CultureInfo.GetCultureInfo("sl-SI");
                 case Languages.SpanishSpain: return CultureInfo.GetCultureInfo("es-ES");
                 case Languages.TurkishTurkey: return CultureInfo.GetCultureInfo("tr-TR");
+                case Languages.TurkmenTurkmenistan: return CultureInfo.GetCultureInfo("tk-TM");
                 case Languages.UkrainianUkraine: return CultureInfo.GetCultureInfo("uk-UA");
                 case Languages.UrduPakistan: return CultureInfo.GetCultureInfo("ur-PK");
             }

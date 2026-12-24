@@ -848,6 +848,7 @@ namespace JuliusSweetland.OptiKey.UI.ViewModels.Management
                     new KeyValueAndTimeSpan(Resources.SLOVENIAN_SLOVENIA, KeyValues.SlovenianSloveniaKey, dictionary.ContainsKey(KeyValues.SlovenianSloveniaKey) ? dictionary[KeyValues.SlovenianSloveniaKey] : null),
                     new KeyValueAndTimeSpan(Resources.SPANISH_SPAIN, KeyValues.SpanishSpainKey, dictionary.ContainsKey(KeyValues.SpanishSpainKey) ? dictionary[KeyValues.SpanishSpainKey] : null),
                     new KeyValueAndTimeSpan(Resources.TURKISH_TURKEY, KeyValues.TurkishTurkeyKey, dictionary.ContainsKey(KeyValues.TurkishTurkeyKey) ? dictionary[KeyValues.TurkishTurkeyKey] : null),
+                    new KeyValueAndTimeSpan(Resources.TURKMEN_TURKMENISTAN, KeyValues.TurkmenTurkmenistanKey, dictionary.ContainsKey(KeyValues.TurkmenTurkmenistanKey) ? dictionary[KeyValues.TurkmenTurkmenistanKey] : null),
                     new KeyValueAndTimeSpan(Resources.UKRAINIAN_UKRAINE, KeyValues.UkrainianUkraineKey, dictionary.ContainsKey(KeyValues.UkrainianUkraineKey) ? dictionary[KeyValues.UkrainianUkraineKey] : null),
                     new KeyValueAndTimeSpan(Resources.URDU_PAKISTAN, KeyValues.UrduPakistanKey, dictionary.ContainsKey(KeyValues.UrduPakistanKey) ? dictionary[KeyValues.UrduPakistanKey] : null),
                 }),

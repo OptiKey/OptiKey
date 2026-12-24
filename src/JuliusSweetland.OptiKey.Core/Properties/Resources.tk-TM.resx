@@ -1,0 +1,2786 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ADD_DICTIONARY_ENTRY" xml:space="preserve">
+    <value>Goş</value>
+  </data>
+  <data name="ADD_NEW_ENTRY_TO_DICTIONARY" xml:space="preserve">
+    <value>Täze ýazgy goş:</value>
+  </data>
+  <data name="ADD_PHRASE_TO_DICTIONARY_CONFIRMATION_MESSAGE" xml:space="preserve">
+    <value>'{0}' söz düzümini '{1}' gysgaltmasy bilen sözlüge goşmak isleýärsiňizmi?</value>
+  </data>
+  <data name="ADD_TO_DICTIONARY_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SÖZLÜGE
+GOŞ</value>
+  </data>
+  <data name="ADD_WORD_TO_DICTIONARY_CONFIRMATION_MESSAGE" xml:space="preserve">
+    <value>'{0}' sözüni sözlüge goşmak isleýärsiňizmi?</value>
+  </data>
+  <data name="ADDED" xml:space="preserve">
+    <value>Goşuldy</value>
+  </data>
+  <data name="ADJUST_BY" xml:space="preserve">
+    <value>{0} piksel üýtget|{0} piksel üýtget</value>
+  </data>
+  <data name="ALPHA_1" xml:space="preserve">
+    <value>HARPLAR 1</value>
+  </data>
+  <data name="ALT" xml:space="preserve">
+    <value>ALT</value>
+  </data>
+  <data name="ANDROID_DARK" xml:space="preserve">
+    <value>Android garaňky</value>
+  </data>
+  <data name="ANDROID_LIGHT" xml:space="preserve">
+    <value>Android ýagty</value>
+  </data>
+  <data name="ANDROID_TWO_TONE" xml:space="preserve">
+    <value>Android iki öwüşginli</value>
+  </data>
+  <data name="AUTO_CAPITALISE_WORDS_LABEL" xml:space="preserve">
+    <value>Sözleri awtomatik baş harp bilen ýaz:</value>
+  </data>
+  <data name="SUGGEST_WORDS_LABEL" xml:space="preserve">
+    <value>Sözleri awtomatik tamamla:</value>
+  </data>
+  <data name="AUTO_SENTENCE_ADJUSTMENTS" xml:space="preserve">
+    <value>Sözlemi awtomatik düzetmeler</value>
+  </data>
+  <data name="AUTO_SPACE_BETWEEN_WORDS_LABEL" xml:space="preserve">
+    <value>Sözleriň arasynda awtomatik boşluk:</value>
+  </data>
+  <data name="BACK_TITLE_CASE" xml:space="preserve">
+    <value>Yza</value>
+  </data>
+  <data name="BACK" xml:space="preserve">
+    <value>YZA</value>
+  </data>
+  <data name="BACK_ONE_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>BIR
+HARP POZ</value>
+  </data>
+  <data name="BACK_WORD_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SÖZI
+POZ</value>
+  </data>
+  <data name="BASS_UNABLE_TO_CREATE_STREAM_FROM_FILE" xml:space="preserve">
+    <value>Bass '{0}' faýlyndan akym döredip bilmedi</value>
+  </data>
+  <data name="BOTTOM" xml:space="preserve">
+    <value>Aşak</value>
+  </data>
+  <data name="BREAK" xml:space="preserve">
+    <value>BREAK</value>
+  </data>
+  <data name="CALIBRATION_ABORT_MESSAGE" xml:space="preserve">
+    <value>Kalibrleme şu habar bilen bes edildi: '{0}'</value>
+  </data>
+  <data name="CALIBRATION_CONFIRMATION_MESSAGE" xml:space="preserve">
+    <value>Täzeden kalibrlemek isleýändigiňize ynamyňyz barmy?</value>
+  </data>
+  <data name="CALIBRATION_ERROR_MESSAGE" xml:space="preserve">
+    <value>Kalibrleme wagtynda ýalňyşlyk ýüze çykdy. Habar: '{0}'</value>
+  </data>
+  <data name="CALIBRATION_FAIL_MESSAGE" xml:space="preserve">
+    <value>Kalibrleme şu habar bilen şowsuz tamamlandy: '{0}'</value>
+  </data>
+  <data name="CALIBRATION_REQUIRES_MANUAL_INTERACTION" xml:space="preserve">
+    <value>Kalibrlemäni el bilen gatnaşmazdan, meselem, syçany ulanmazdan tamamlap bolmaýar. Kompýuteriňizi el bilen dolandyryp bilmeýän bolsaňyz, kalibrleme ädiminde galmagyňyz mümkin.
+Täzeden kalibrlemek isleýändigiňize ynamyňyz barmy?</value>
+  </data>
+  <data name="CALIBRATION_STOPPED_MESSAGE" xml:space="preserve">
+    <value>Kalibrleme näbelli sebäbe görä togtady. Habar: '{0}'</value>
+  </data>
+  <data name="CALIBRATION_SUCCESS_WITH_ACCURACY" xml:space="preserve">
+    <value>Kalibrleme şowly geçdi! Takyklyk (ortaça ýalňyşlyk derejesi = {0})</value>
+  </data>
+  <data name="CANCEL" xml:space="preserve">
+    <value>ÝATYR</value>
+  </data>
+  <data name="CAPTURE_TIMEOUT_LABEL" xml:space="preserve">
+    <value>Ýazgy wagt çägi (ms):</value>
+  </data>
+  <data name="CHECK_FOR_UPDATES_AT_STARTUP_LABEL" xml:space="preserve">
+    <value>Açylanda täzelenmeleri barla:</value>
+  </data>
+  <data name="CLEAR" xml:space="preserve">
+    <value>ARASSALA</value>
+  </data>
+  <data name="CLICK_AND_DRAG_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>BASYP
+SÜÝRE</value>
+  </data>
+  <data name="CLICK_SOUND_1" xml:space="preserve">
+    <value>Çyrt 1</value>
+  </data>
+  <data name="CLICK_SOUND_2" xml:space="preserve">
+    <value>Çyrt 2</value>
+  </data>
+  <data name="CLICK_SOUND_3" xml:space="preserve">
+    <value>Çyrt 3</value>
+  </data>
+  <data name="CLICK_SOUND_4" xml:space="preserve">
+    <value>Çyrt 4</value>
+  </data>
+  <data name="CLICK_SOUND_5" xml:space="preserve">
+    <value>Çyrt 5</value>
+  </data>
+  <data name="CLICK_SOUND_6" xml:space="preserve">
+    <value>Çyrt 6</value>
+  </data>
+  <data name="COLLAPSE_DOCK_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>PANELI
+ÝYGNA</value>
+  </data>
+  <data name="COLLAPSED_DOCK_THICKNESS" xml:space="preserve">
+    <value>Ýygnalan paneliň galyňlygy (doly galyňlygyň %-i hökmünde):</value>
+  </data>
+  <data name="CONTEXTUAL_MENU_KEY" xml:space="preserve">
+    <value>MENÝU</value>
+  </data>
+  <data name="CONVERSATION" xml:space="preserve">
+    <value>SÖHBET</value>
+  </data>
+  <data name="CONVERSATION_LAYOUT" xml:space="preserve">
+    <value>Söhbet harplary</value>
+  </data>
+  <data name="CONVERSATION_NUM_SYM_LAYOUT" xml:space="preserve">
+    <value>Söhbet sanlary we nyşanlary</value>
+  </data>
+  <data name="CONVERSATION_ONLY_MODE_LABEL" xml:space="preserve">
+    <value>Diňe söhbet tertibi:</value>
+  </data>
+  <data name="CORRUPTED_SETTINGS_MESSAGE" xml:space="preserve">
+    <value>Optikey ulanyjy sazlamalaryňyzyň faýlynyň zaýalanandygyny we düzedilmelidigini anyklady. Munuň üçin köne nusga ýa-da, bu mümkin bolmasa, deslapky nusga dikeldiler.
+
+Ulanyjy sazlamalaryňyzy täzeden düzmek we programmany täzeden açmak üçin Hawa düwmesine basyň.
+
+Sazlamalar faýlyny el bilen düzetmek ýa-da göçürip almak üçin programmany ýapmak isleseňiz, Ýok düwmesine basyň.</value>
+  </data>
+  <data name="CORRUPTED_SETTINGS_TITLE" xml:space="preserve">
+    <value>Wah! Ulanyjy sazlamalarynyň faýly zaýalanana meňzeýär.</value>
+  </data>
+  <data name="CRASH_MESSAGE" xml:space="preserve">
+    <value>Erbet habar: Optikey büdräp ýykyldy we ýapylmaly boldy.
+
+Näme bolandygy barada jikme-jik e-poçta iberseňiz, örän peýdaly bolardy: crash@optikey.org
+
+Uçran oňaýsyzlygyňyz üçin ötünç soraýarys.</value>
+  </data>
+  <data name="CRASH_TITLE" xml:space="preserve">
+    <value>Wah!</value>
+  </data>
+  <data name="CTRL" xml:space="preserve">
+    <value>CTRL</value>
+  </data>
+  <data name="CURRENCIES" xml:space="preserve">
+    <value>PUL BIRLIKLERI</value>
+  </data>
+  <data name="CURRENCIES_LAYOUT_1" xml:space="preserve">
+    <value>Pul birlikleri 1</value>
+  </data>
+  <data name="CURRENCIES_LAYOUT_2" xml:space="preserve">
+    <value>Pul birlikleri 2</value>
+  </data>
+  <data name="CURSOR_HEIGHT_LABEL" xml:space="preserve">
+    <value>Kursoryň beýikligi (piksel):</value>
+  </data>
+  <data name="CURSOR_WIDTH_LABEL" xml:space="preserve">
+    <value>Kursoryň ini (piksel):</value>
+  </data>
+  <data name="CUSTOM_LAYOUT" xml:space="preserve">
+    <value>Dinamik klawiatura faýly</value>
+  </data>
+  <data name="DANISH_DENMARK" xml:space="preserve">
+    <value>Daniýa dili (Daniýa) / Dansk (Danmark)</value>
+  </data>
+  <data name="DANISH_DENMARK_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Daniýa dili
+(Daniýa) /
+Dansk
+(Danmark)</value>
+  </data>
+  <data name="DEBUGGING_MODE_LABEL" xml:space="preserve">
+    <value>Düzediş (debug) tertibi:</value>
+  </data>
+  <data name="DECREASE_OPACITY_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>DURULYGY
+ARTDYR</value>
+  </data>
+  <data name="DEL" xml:space="preserve">
+    <value>DEL</value>
+  </data>
+  <data name="DELETE_DICTIONARY_ENTRY" xml:space="preserve">
+    <value>Poz</value>
+  </data>
+  <data name="DIACRITICS" xml:space="preserve">
+    <value>DIAKRITIKA</value>
+  </data>
+  <data name="DIACRITICS_LAYOUT_1" xml:space="preserve">
+    <value>Diakritik belgiler 1</value>
+  </data>
+  <data name="DIACRITICS_LAYOUT_2" xml:space="preserve">
+    <value>Diakritik belgiler 2</value>
+  </data>
+  <data name="DIACRITICS_LAYOUT_3" xml:space="preserve">
+    <value>Diakritik belgiler 3</value>
+  </data>
+  <data name="DICTIONARY" xml:space="preserve">
+    <value>Sözlük</value>
+  </data>
+  <data name="DICTIONARY_FILE_NOT_FOUND_ERROR" xml:space="preserve">
+    <value>Ulanyjy sözlügi ýok we asyl sözlük şu ýolda tapylmady: '{0}'</value>
+  </data>
+  <data name="DISPLAY_FOR_X_SECONDS_PER_CHARACTER_LABEL" xml:space="preserve">
+    <value>Habaryň her harpy üçin X sekunt görkez:</value>
+  </data>
+  <data name="DO_AT_CURRENT_LOCATION" xml:space="preserve">
+    <value>Häzirki ýerde ýerine ýetir...</value>
+  </data>
+  <data name="DO_AT_POINT" xml:space="preserve">
+    <value>Nokatda ýerine ýetir...</value>
+  </data>
+  <data name="DOWN_ARROW_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK
+OK</value>
+  </data>
+  <data name="DURATION_FORMAT" xml:space="preserve">
+    <value> ({0:#,###}ms)</value>
+  </data>
+  <data name="END" xml:space="preserve">
+    <value>END</value>
+  </data>
+  <data name="ENGLISH_CANADA" xml:space="preserve">
+    <value>Iňlis dili (Kanada) / English (Canada)</value>
+  </data>
+  <data name="ENGLISH_UK" xml:space="preserve">
+    <value>Iňlis dili (Beýik Britaniýa) / English (UK)</value>
+  </data>
+  <data name="ENGLISH_US" xml:space="preserve">
+    <value>Iňlis dili (ABŞ) / English (US)</value>
+  </data>
+  <data name="ENTER" xml:space="preserve">
+    <value>ENTER</value>
+  </data>
+  <data name="ENTRY_ADDED_TO_DICTIONARY" xml:space="preserve">
+    <value>Ajaýyp. '{0}' sözlüge goşuldy.</value>
+  </data>
+  <data name="ERROR_SOUND_LABEL" xml:space="preserve">
+    <value>Ýalňyşlyk:</value>
+  </data>
+  <data name="ESC" xml:space="preserve">
+    <value>ESC</value>
+  </data>
+  <data name="EXPAND" xml:space="preserve">
+    <value>GIŇELT</value>
+  </data>
+  <data name="EXPAND_DOCK_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>PANELI
+GIŇELT</value>
+  </data>
+  <data name="EXPAND_DOWN_AND_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK WE
+ÇEPE
+GIŇELT</value>
+  </data>
+  <data name="EXPAND_DOWN_AND_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK WE
+SAGA
+GIŇELT</value>
+  </data>
+  <data name="EXPAND_DOWN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK
+GIŇELT</value>
+  </data>
+  <data name="EXPAND_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÇEPE
+GIŇELT</value>
+  </data>
+  <data name="EXPAND_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SAGA
+GIŇELT</value>
+  </data>
+  <data name="EXPAND_UP_AND_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY WE
+ÇEPE
+GIŇELT</value>
+  </data>
+  <data name="EXPAND_UP_AND_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY WE
+SAGA
+GIŇELT</value>
+  </data>
+  <data name="EXPAND_UP_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY
+GIŇELT</value>
+  </data>
+  <data name="FALLING_SOUND_1" xml:space="preserve">
+    <value>Gaçýan ses 1</value>
+  </data>
+  <data name="FALLING_SOUND_2" xml:space="preserve">
+    <value>Gaçýan ses 2</value>
+  </data>
+  <data name="FILL_PIE" xml:space="preserve">
+    <value>Tegelek dolmak</value>
+  </data>
+  <data name="FIXATIONS_DWELL" xml:space="preserve">
+    <value>Seredip saklamak (dwell)</value>
+  </data>
+  <data name="FONT" xml:space="preserve">
+    <value>Şrift</value>
+  </data>
+  <data name="FONT_FAMILY_LABEL" xml:space="preserve">
+    <value>Şrift maşgalasy:</value>
+  </data>
+  <data name="FONT_STRETCH_LABEL" xml:space="preserve">
+    <value>Şriftiň giňligi:</value>
+  </data>
+  <data name="FONT_WEIGHT_LABEL" xml:space="preserve">
+    <value>Şriftiň galyňlygy:</value>
+  </data>
+  <data name="FRENCH_FRANCE" xml:space="preserve">
+    <value>Fransuz dili (Fransiýa) / Français (France)</value>
+  </data>
+  <data name="FULL_DOCK_THICKNESS_LABEL" xml:space="preserve">
+    <value>Doly paneliň galyňlygy (ekranyň %-i hökmünde):</value>
+  </data>
+  <data name="GAZE_TRACKER" xml:space="preserve">
+    <value>Gaze Tracker</value>
+  </data>
+  <data name="GROW" xml:space="preserve">
+    <value>Ulalmak</value>
+  </data>
+  <data name="HOME" xml:space="preserve">
+    <value>HOME</value>
+  </data>
+  <data name="HORIZONTAL_FILL" xml:space="preserve">
+    <value>Keseligine dolduryş (ekranyň %-i hökmünde):</value>
+  </data>
+  <data name="INCOMPLETE_KEY_FIXATION_TTL_LABEL" xml:space="preserve">
+    <value>Tamamlanmadyk düwme seredişleriniň möhleti (ms):</value>
+  </data>
+  <data name="INCREASE_OPACITY_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>DURULYGY
+AZALT</value>
+  </data>
+  <data name="INFO_SOUND_LABEL" xml:space="preserve">
+    <value>Maglumat:</value>
+  </data>
+  <data name="INS" xml:space="preserve">
+    <value>INS</value>
+  </data>
+  <data name="INTELLIGENTLY_SUPPRESS_AUTO_CAPS" xml:space="preserve">
+    <value>...ýöne peýdasyz bolaýjak ýerlerde awtomatik baş harpy akylly ýagdaýda öçür:</value>
+  </data>
+  <data name="INVALID_KEYBOARD_AND_LANGUAGE_ERROR" xml:space="preserve">
+    <value>Häzirki klawiatura we dil utgaşmasy nädogry</value>
+  </data>
+  <data name="JUMP" xml:space="preserve">
+    <value>BÖKÜŞ</value>
+  </data>
+  <data name="JUMP_DOWN_AND_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK WE
+ÇEPE
+BÖK</value>
+  </data>
+  <data name="JUMP_DOWN_AND_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK WE
+SAGA
+BÖK</value>
+  </data>
+  <data name="JUMP_DOWN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK
+BÖK</value>
+  </data>
+  <data name="JUMP_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÇEPE
+BÖK</value>
+  </data>
+  <data name="JUMP_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SAGA
+BÖK</value>
+  </data>
+  <data name="JUMP_UP_AND_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY WE
+ÇEPE
+BÖK</value>
+  </data>
+  <data name="JUMP_UP_AND_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY WE
+SAGA
+BÖK</value>
+  </data>
+  <data name="JUMP_UP_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY
+BÖK</value>
+  </data>
+  <data name="KEY_CASE_LABEL" xml:space="preserve">
+    <value>Düwme ýazgysynyň görnüşi:</value>
+  </data>
+  <data name="COMPLETION_TIMES_HINT" xml:space="preserve">
+    <value>Indiki saýlamalary çaltlandyrmak ýa-da haýallatmak üçin birnäçe bahany otur bilen bölüp giriziň.
+Meselem: 1250,750,450,250</value>
+  </data>
+  <data name="KEY_FIXATION_TIME_TO_COMPLETE_LABEL" xml:space="preserve">
+    <value>Düwmäni tamamlamak we gaýtalamak üçin wagt (ms):</value>
+  </data>
+  <data name="KEY_FIXATION_TIME_TO_LOCK_ON_LABEL" xml:space="preserve">
+    <value>Düwmä berkitmek üçin seredip durmaly wagt (ms):</value>
+  </data>
+  <data name="KEY_SELECTION_KEYBOARD_KEY_LABEL" xml:space="preserve">
+    <value>Düwme saýlamak üçin klawiatura düwmesi:</value>
+  </data>
+  <data name="KEY_SELECTION_MOUSE_BUTTON_LABEL" xml:space="preserve">
+    <value>Düwme saýlamak üçin syçan düwmesi:</value>
+  </data>
+  <data name="KEY_SELECTION_SOUND_LABEL" xml:space="preserve">
+    <value>Düwme saýlamak:</value>
+  </data>
+  <data name="KEY_SELECTION_SOURCE_LABEL" xml:space="preserve">
+    <value>Düwme saýlamagyň çeşmesi:</value>
+  </data>
+  <data name="KEY_SELECTION_TRIGGER_DESCRIPTION" xml:space="preserve">
+    <value>Düwme saýlamak: {0}</value>
+  </data>
+  <data name="KEYBOARD_KEY" xml:space="preserve">
+    <value>Klawiatura düwmesi</value>
+  </data>
+  <data name="LANGUAGE" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="KEYBOARD_AND_DICTIONARY_LANGUAGE_DESCRIPTION" xml:space="preserve">
+    <value>Klawiaturanyň dili: {0}</value>
+  </data>
+  <data name="KEYBOARD_AND_DICTIONARY_LANGUAGE_LABEL" xml:space="preserve">
+    <value>Klawiaturanyň dili:</value>
+  </data>
+  <data name="KEYBOARD_FOLDER_CAN_BE_CHANGED_SPLIT_LINE" xml:space="preserve">
+    <value>Klawiaturalar bukjasyny \n Dolandyryş merkezinde (Görnüş bölümi) saýlap bolýar</value>
+  </data>
+  <data name="LEFT" xml:space="preserve">
+    <value>Çep</value>
+  </data>
+  <data name="LEFT_ARROW_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÇEP
+OK</value>
+  </data>
+  <data name="LEFT_CLICK_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÇEP
+BASYŞ</value>
+  </data>
+  <data name="LEFT_DOUBLE_CLICK_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÇEP
+IKI BASYŞ</value>
+  </data>
+  <data name="LEFT_DOWN_UP_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÇEP
+BAS/GOÝBER</value>
+  </data>
+  <data name="LOOK" xml:space="preserve">
+    <value>Görnüş</value>
+  </data>
+  <data name="LOWER_CASE" xml:space="preserve">
+    <value>Hemmesi kiçi harp bilen</value>
+  </data>
+  <data name="MAGNETIC_CURSOR_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>MAGNIT
+KURSOR</value>
+  </data>
+  <data name="MAGNIFIER" xml:space="preserve">
+    <value>ULALDYJY</value>
+  </data>
+  <data name="MAGNIFIER_CENTER_ON_SCREEN" xml:space="preserve">
+    <value>Ulaldyjy penjiräni ekranyň ortasynda görkez:</value>
+  </data>
+  <data name="MAGNIFY_DESTINATION_LABEL" xml:space="preserve">
+    <value>Ulaldylan görnüş (ekranyň iň köp %-i):</value>
+  </data>
+  <data name="MAGNIFY_SOURCE_LABEL" xml:space="preserve">
+    <value>Ulaldyjynyň saýlawy (ekranyň alynýan %-i):</value>
+  </data>
+  <data name="MANAGEMENT_CONSOLE_DESCRIPTION" xml:space="preserve">
+    <value>Dolandyryş merkezi: ALT + M</value>
+  </data>
+  <data name="MANAGEMENT_CONSOLE_TITLE" xml:space="preserve">
+    <value>Optikey dolandyryş merkezi</value>
+  </data>
+  <data name="MAX_DICTIONARY_MATCHES_LABEL" xml:space="preserve">
+    <value>Sözlükdäki gabat gelmeleriň iň köp sany:</value>
+  </data>
+  <data name="MENU" xml:space="preserve">
+    <value>MENÝU</value>
+  </data>
+  <data name="MENU_LAYOUT" xml:space="preserve">
+    <value>Menýu</value>
+  </data>
+  <data name="MIDDLE_CLICK_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ORTA
+BASYŞ</value>
+  </data>
+  <data name="MIDDLE_DOWN_UP_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ORTA
+BAS/GOÝBER</value>
+  </data>
+  <data name="MINIMISE" xml:space="preserve">
+    <value>KIÇELT</value>
+  </data>
+  <data name="MINIMISED_LAYOUT" xml:space="preserve">
+    <value>Kiçeldilen</value>
+  </data>
+  <data name="MINIMISED_POSITION_LABEL" xml:space="preserve">
+    <value>Kiçeldilen ýagdaýdaky ýeri:</value>
+  </data>
+  <data name="MINIMUM_DWELL_TIME_TO_INCLUDE_IN_CAPTURE" xml:space="preserve">
+    <value>Ýazga goşmak üçin düwmä iň az seredilmeli wagt (ms):</value>
+  </data>
+  <data name="MISC" xml:space="preserve">
+    <value>Başgalar</value>
+  </data>
+  <data name="MOUSE" xml:space="preserve">
+    <value>SYÇAN</value>
+  </data>
+  <data name="MOUSE_BUTTON" xml:space="preserve">
+    <value>Syçan düwmesi</value>
+  </data>
+  <data name="MOUSE_CLICK_SOUND_1" xml:space="preserve">
+    <value>Syçan basyşy 1</value>
+  </data>
+  <data name="MOUSE_CLICK_SOUND_2" xml:space="preserve">
+    <value>Syçan basyşy 2</value>
+  </data>
+  <data name="MOUSE_CLICK_SOUND_3" xml:space="preserve">
+    <value>Syçan basyşy 3</value>
+  </data>
+  <data name="MOUSE_CLICK_SOUND_4" xml:space="preserve">
+    <value>Syçan basyşy 4</value>
+  </data>
+  <data name="MOUSE_CLICK_SOUND_LABEL" xml:space="preserve">
+    <value>Syçan basyşy:</value>
+  </data>
+  <data name="MOUSE_DOUBLE_CLICK_SOUND_1" xml:space="preserve">
+    <value>Syçan iki basyşy 1</value>
+  </data>
+  <data name="MOUSE_DOUBLE_CLICK_SOUND_2" xml:space="preserve">
+    <value>Syçan iki basyşy 2</value>
+  </data>
+  <data name="MOUSE_DOUBLE_CLICK_SOUND_3" xml:space="preserve">
+    <value>Syçan iki basyşy 3</value>
+  </data>
+  <data name="MOUSE_DOUBLE_CLICK_SOUND_LABEL" xml:space="preserve">
+    <value>Syçan iki gezek basyş:</value>
+  </data>
+  <data name="MOUSE_DOWN_SOUND_1" xml:space="preserve">
+    <value>Syçan basylanda 1</value>
+  </data>
+  <data name="MOUSE_DOWN_SOUND_2" xml:space="preserve">
+    <value>Syçan basylanda 2</value>
+  </data>
+  <data name="MOUSE_DOWN_SOUND_3" xml:space="preserve">
+    <value>Syçan basylanda 3</value>
+  </data>
+  <data name="MOUSE_DOWN_SOUND_4" xml:space="preserve">
+    <value>Syçan basylanda 4</value>
+  </data>
+  <data name="MOUSE_DOWN_SOUND_LABEL" xml:space="preserve">
+    <value>Syçan basylanda:</value>
+  </data>
+  <data name="MOUSE_LAYOUT" xml:space="preserve">
+    <value>Syçan</value>
+  </data>
+  <data name="MOUSE_POSITION" xml:space="preserve">
+    <value>Syçanyň ýeri</value>
+  </data>
+  <data name="MOUSE_POSITION_SAMPLE_INTERVAL_LABEL" xml:space="preserve">
+    <value>Syçanyň ýerini barlamak aralygy (ms):</value>
+  </data>
+  <data name="MOUSE_SCROLL_SOUND_1" xml:space="preserve">
+    <value>Syçan aýlawy 1</value>
+  </data>
+  <data name="MOUSE_SCROLL_SOUND_2" xml:space="preserve">
+    <value>Syçan aýlawy 2</value>
+  </data>
+  <data name="MOUSE_SCROLL_SOUND_3" xml:space="preserve">
+    <value>Syçan aýlawy 3</value>
+  </data>
+  <data name="MOUSE_SCROLL_SOUND_4" xml:space="preserve">
+    <value>Syçan aýlawy 4</value>
+  </data>
+  <data name="MOUSE_SCROLL_SOUND_5" xml:space="preserve">
+    <value>Syçan aýlawy 5</value>
+  </data>
+  <data name="MOUSE_SCROLL_SOUND_6" xml:space="preserve">
+    <value>Syçan aýlawy 6</value>
+  </data>
+  <data name="MOUSE_SCROLL_SOUND_LABEL" xml:space="preserve">
+    <value>Syçan aýlawy:</value>
+  </data>
+  <data name="MOUSE_UP_SOUND_1" xml:space="preserve">
+    <value>Syçan goýberilende 1</value>
+  </data>
+  <data name="MOUSE_UP_SOUND_2" xml:space="preserve">
+    <value>Syçan goýberilende 2</value>
+  </data>
+  <data name="MOUSE_UP_SOUND_3" xml:space="preserve">
+    <value>Syçan goýberilende 3</value>
+  </data>
+  <data name="MOUSE_UP_SOUND_4" xml:space="preserve">
+    <value>Syçan goýberilende 4</value>
+  </data>
+  <data name="MOUSE_UP_SOUND_LABEL" xml:space="preserve">
+    <value>Syçan goýberilende:</value>
+  </data>
+  <data name="MOVE" xml:space="preserve">
+    <value>SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_BY" xml:space="preserve">
+    <value>{0} piksel
+süýşür:|{0} piksel
+süýşür:</value>
+  </data>
+  <data name="MOVE_DOWN_AND_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK WE
+ÇEPE
+SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_DOWN_AND_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK WE
+SAGA
+SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_DOWN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK
+SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÇEPE
+SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SAGA
+SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_TO_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ŞU ÝERE
+SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_UP_AND_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY WE
+ÇEPE
+SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_UP_AND_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY WE
+SAGA
+SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_UP_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY
+SÜÝŞÜR</value>
+  </data>
+  <data name="MULTI_KEY_CAPTURES" xml:space="preserve">
+    <value>Köp düwmeli ýazgy</value>
+  </data>
+  <data name="MULTI_KEY_CAPTURES_ENABLED_LABEL" xml:space="preserve">
+    <value>Köp düwmeli ýazgy açyk:</value>
+  </data>
+  <data name="MULTI_KEY_SELECTION" xml:space="preserve">
+    <value>Köp düwmeli saýlaw</value>
+  </data>
+  <data name="MULTI_KEY_SELECTION_ENDING_SOUND_LABEL" xml:space="preserve">
+    <value>Köp düwmeli saýlawyň soňy:</value>
+  </data>
+  <data name="MULTI_KEY_SELECTION_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>KÖP DÜWMELI
+SAÝLAW</value>
+  </data>
+  <data name="MULTI_KEY_SELECTION_STARTING_SOUND_LABEL" xml:space="preserve">
+    <value>Köp düwmeli saýlawyň başy:</value>
+  </data>
+  <data name="NEW_DICTIONARY_ENTRY_WILL_CONTAIN_CAPITALS" xml:space="preserve">
+    <value>
+(Sözlükdäki täze ýazgyda baş harplar bolar)</value>
+  </data>
+  <data name="NEXT" xml:space="preserve">
+    <value>INDIKI</value>
+  </data>
+  <data name="NO" xml:space="preserve">
+    <value>ÝOK</value>
+  </data>
+  <data name="NO_KEYBOARDS_FOUND" xml:space="preserve">
+    <value>Klawiatura tapylmady</value>
+  </data>
+  <data name="NO_NEW_ENTRIES_IN_SCRATCHPAD" xml:space="preserve">
+    <value>Ýazgy meýdançasynda sözlükde entek ýok söz ýa-da söz düzümi tapylmady.</value>
+  </data>
+  <data name="NO_SOUND" xml:space="preserve">
+    <value>Ýok</value>
+  </data>
+  <data name="NOTHING_NEW" xml:space="preserve">
+    <value>Hmm, bu ýerde täze zat ýok!</value>
+  </data>
+  <data name="NOTIFICATIONS" xml:space="preserve">
+    <value>Bildirişler</value>
+  </data>
+  <data name="NUM_LK_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>NUM
+LK</value>
+  </data>
+  <data name="NUM_SYM_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SAN
+NYŞ</value>
+  </data>
+  <data name="NUMBERS_AND_SYMBOLS" xml:space="preserve">
+    <value>SANLAR
+WE NYŞANLAR</value>
+  </data>
+  <data name="NUMBERS_SYMBOLS_LAYOUT_1" xml:space="preserve">
+    <value>Sanlar we nyşanlar 1</value>
+  </data>
+  <data name="NUMBERS_SYMBOLS_LAYOUT_2" xml:space="preserve">
+    <value>Sanlar we nyşanlar 2</value>
+  </data>
+  <data name="NUMBERS_SYMBOLS_LAYOUT_3" xml:space="preserve">
+    <value>Sanlar we nyşanlar 3</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="OPTIKEY_PRO_DESCRIPTION" xml:space="preserve">
+    <value>Optikey Pro : Kompýuteri dolandyrmak we aragatnaşyk</value>
+  </data>
+  <data name="OTHER" xml:space="preserve">
+    <value>Başga</value>
+  </data>
+  <data name="PARENT_WINDOW_COULD_NOT_BE_FOUND" xml:space="preserve">
+    <value>Esasy penjire tapylmady. Dowam edip bolmaýar</value>
+  </data>
+  <data name="PG_DN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>PG
+DN</value>
+  </data>
+  <data name="PG_UP_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>PG
+UP</value>
+  </data>
+  <data name="PHYSICAL_KEYS_LAYOUT" xml:space="preserve">
+    <value>Fiziki düwmeler</value>
+  </data>
+  <data name="PHYSICAL_KEYS_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>FIZIKI
+DÜWMELER</value>
+  </data>
+  <data name="PLAY_SOUND" xml:space="preserve">
+    <value>Diňle</value>
+  </data>
+  <data name="POINT_AND_SELECTING" xml:space="preserve">
+    <value>Görkezmek we saýlamak</value>
+  </data>
+  <data name="POINT_FIXATION_RADIUS_LABEL" xml:space="preserve">
+    <value>Nokada seretmegiň radiusy (piksel):</value>
+  </data>
+  <data name="POINT_FIXATION_TIME_TO_COMPLETE_LABEL" xml:space="preserve">
+    <value>Nokady tamamlamak üçin seredip durmaly wagt (ms):</value>
+  </data>
+  <data name="POINT_FIXATION_TIME_TO_LOCK_ON_LABEL" xml:space="preserve">
+    <value>Nokada berkitmek üçin seredip durmaly wagt (ms):</value>
+  </data>
+  <data name="POINT_LOCK_ON_RADIUS_LABEL" xml:space="preserve">
+    <value>Nokada berkitmegiň radiusy (piksel):</value>
+  </data>
+  <data name="POINT_SELECTION_DESCRIPTION" xml:space="preserve">
+    <value>Nokat saýlamak: {0}</value>
+  </data>
+  <data name="POINT_SELECTION_KEYBOARD_KEY_LABEL" xml:space="preserve">
+    <value>Nokat saýlamak üçin klawiatura düwmesi:</value>
+  </data>
+  <data name="POINT_SELECTION_MOUSE_BUTTON_LABEL" xml:space="preserve">
+    <value>Nokat saýlamak üçin syçan düwmesi:</value>
+  </data>
+  <data name="POINT_SELECTION_SOURCE_LABEL" xml:space="preserve">
+    <value>Nokat saýlamagyň çeşmesi:</value>
+  </data>
+  <data name="POINTING" xml:space="preserve">
+    <value>Görkezmek</value>
+  </data>
+  <data name="POINTING_SOURCE_DESCRIPTION" xml:space="preserve">
+    <value>Görkezmek: {0}</value>
+  </data>
+  <data name="PREV" xml:space="preserve">
+    <value>ÖŇKI</value>
+  </data>
+  <data name="PRNT_SCR_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>PRNT
+SCR</value>
+  </data>
+  <data name="PROBLEM_LOADING_KEYBOARD" xml:space="preserve">
+    <value>KLAWIATURANY ÝÜKLÄP BOLMADY</value>
+  </data>
+  <data name="QUIT" xml:space="preserve">
+    <value>ÇYK</value>
+  </data>
+  <data name="QUIT_CONFIRMATION_MESSAGE" xml:space="preserve">
+    <value>Çykmak isleýändigiňize doly ynamyňyz barmy?</value>
+  </data>
+  <data name="QUIT_MESSAGE" xml:space="preserve">
+    <value>Çykmak isleýändigiňize ynamyňyz barmy?</value>
+  </data>
+  <data name="RATE_LABEL" xml:space="preserve">
+    <value>Tizlik:</value>
+  </data>
+  <data name="RE_CALIBRATE" xml:space="preserve">
+    <value>TÄZEDEN KALIBRLE</value>
+  </data>
+  <data name="REPEAT_LAST_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SOŇKUSYNY
+GAÝTALA</value>
+  </data>
+  <data name="REQUIRED_SERVICES_NOT_PASSED_TO_MANAGEMENT_WINDOW" xml:space="preserve">
+    <value>Ses we/ýa-da sözlük hyzmaty dolandyryş penjiresiniň hereketine berilmedi.</value>
+  </data>
+  <data name="RESTART_MESSAGE" xml:space="preserve">
+    <value>Üýtgeşmeleriňizi ulanmak üçin Optikey täzeden açylmaly.
+Täzeden açmak üçin OK düwmesine, üýtgeşmeleri ýatyrmak üçin CANCEL düwmesine basyň</value>
+  </data>
+  <data name="RESTORE_DICTIONARY_ENTRY" xml:space="preserve">
+    <value>Dikelt</value>
+  </data>
+  <data name="RESUMING_INCOMPLETE_KEY_FIXATION_REQUIRES_NEW_LOCK_ON_LABEL" xml:space="preserve">
+    <value>Tamamlanmadyk düwme seredişini dowam etmek üçin täzeden berkitmek gerek:</value>
+  </data>
+  <data name="RIGHT" xml:space="preserve">
+    <value>Sag</value>
+  </data>
+  <data name="RIGHT_ARROW_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SAG
+OK</value>
+  </data>
+  <data name="RIGHT_CLICK_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SAG
+BASYŞ</value>
+  </data>
+  <data name="RIGHT_UP_DOWN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SAG
+BAS/GOÝBER</value>
+  </data>
+  <data name="RISING_SOUND_1" xml:space="preserve">
+    <value>Ýokarlanýan ses 1</value>
+  </data>
+  <data name="RISING_SOUND_2" xml:space="preserve">
+    <value>Ýokarlanýan ses 2</value>
+  </data>
+  <data name="RUSSIAN_RUSSIA" xml:space="preserve">
+    <value>Rus dili (Russiýa) / Русский (Россия)</value>
+  </data>
+  <data name="SPANISH_SPAIN" xml:space="preserve">
+    <value>Ispan dili (Ispaniýa) / Español (España)</value>
+  </data>
+  <data name="SAME_AS_DOCK_POSITION" xml:space="preserve">
+    <value>Paneliň ýeri bilen deň</value>
+  </data>
+  <data name="SCRATCHPAD_NUMBER_OF_LINES_LABEL" xml:space="preserve">
+    <value>Ýazgy meýdançasynyň setir sany:</value>
+  </data>
+  <data name="SCRN_LK_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SCR
+LK</value>
+  </data>
+  <data name="SCROLL_BY" xml:space="preserve">
+    <value>{0} ädim
+aýla:|{0} ädim
+aýla:</value>
+  </data>
+  <data name="SCROLL_DOWN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK
+AÝLA</value>
+  </data>
+  <data name="SCROLL_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÇEPE
+AÝLA</value>
+  </data>
+  <data name="SCROLL_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SAGA
+AÝLA</value>
+  </data>
+  <data name="SCROLL_UP_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY
+AÝLA</value>
+  </data>
+  <data name="SELECTION" xml:space="preserve">
+    <value>Saýlaw</value>
+  </data>
+  <data name="SELECTION_PROGRESS_INDICATOR_BEHAVIOUR_LABEL" xml:space="preserve">
+    <value>Saýlaw görkezijisiniň hereketi:</value>
+  </data>
+  <data name="SELECTION_PROGRESS_INDICATOR_END_SIZE_LABEL" xml:space="preserve">
+    <value>Saýlaw görkezijisiniň soňky ölçegi (%):</value>
+  </data>
+  <data name="SELECTION_PROGRESS_INDICATOR_START_SIZE_LABEL" xml:space="preserve">
+    <value>Saýlaw görkezijisiniň başlangyç ölçegi (%):</value>
+  </data>
+  <data name="SHIFT" xml:space="preserve">
+    <value>SHIFT</value>
+  </data>
+  <data name="SHOW_SPLASH_SCREEN_ON_STARTUP_LABEL" xml:space="preserve">
+    <value>Açylanda başlangyç penjiräni görkez:</value>
+  </data>
+  <data name="SHRINK" xml:space="preserve">
+    <value>DARALT</value>
+  </data>
+  <data name="SHRINK_DOWN_AND_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK WE
+ÇEPE
+DARALT</value>
+  </data>
+  <data name="SHRINK_DOWN_AND_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK WE
+SAGA
+DARALT</value>
+  </data>
+  <data name="SHRINK_DOWN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>AŞAK
+DARALT</value>
+  </data>
+  <data name="SHRINK_INDICATOR" xml:space="preserve">
+    <value>Kiçelmek</value>
+  </data>
+  <data name="SHRINK_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÇEPE
+DARALT</value>
+  </data>
+  <data name="SHRINK_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>SAGA
+DARALT</value>
+  </data>
+  <data name="SHRINK_UP_AND_LEFT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY WE
+ÇEPE
+DARALT</value>
+  </data>
+  <data name="SHRINK_UP_AND_RIGHT_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY WE
+SAGA
+DARALT</value>
+  </data>
+  <data name="SHRINK_UP_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY
+DARALT</value>
+  </data>
+  <data name="SIMILAR_DICTIONARY_ENTRIES_EXIST" xml:space="preserve">
+    <value>(Bilgiňiz üçin, sözlükde eýýäm meňzeş ýazgylar bar: {0})</value>
+  </data>
+  <data name="SIZE_AND_POSITION_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÖLÇEG
+WE ÝERI</value>
+  </data>
+  <data name="SIZE_POSITION_LAYOUT" xml:space="preserve">
+    <value>Ölçeg we ýeri</value>
+  </data>
+  <data name="SLEEP" xml:space="preserve">
+    <value>UKY</value>
+  </data>
+  <data name="SOUND_EFFECTS" xml:space="preserve">
+    <value>Ses effektleri</value>
+  </data>
+  <data name="SOUNDS" xml:space="preserve">
+    <value>Sesler</value>
+  </data>
+  <data name="SOURCE_LABEL" xml:space="preserve">
+    <value>Çeşme:</value>
+  </data>
+  <data name="SPACE" xml:space="preserve">
+    <value>BOŞLUK</value>
+  </data>
+  <data name="SPEAK" xml:space="preserve">
+    <value>SESLE</value>
+  </data>
+  <data name="SPEECH" xml:space="preserve">
+    <value>Sesli okamak</value>
+  </data>
+  <data name="STARTUP_KEYBOARD_LABEL" xml:space="preserve">
+    <value>Açylandaky klawiatura:</value>
+  </data>
+  <data name="STARTUP_KEYBOARD_FILE_LOCATION_LABEL" xml:space="preserve">
+    <value>Dinamik klawiatura faýly:</value>
+  </data>
+  <data name="STOP_SIGNAL_LABEL" xml:space="preserve">
+    <value>Togtatmak signaly:</value>
+  </data>
+  <data name="SUCCESS" xml:space="preserve">
+    <value>Şowly</value>
+  </data>
+  <data name="SUPPRESS_MODIFIERS_IN_MOUSE_KEYBOARD_LABEL" xml:space="preserve">
+    <value>Syçan klawiaturasynda üýtgediji düwmeleri öçür:</value>
+  </data>
+  <data name="TAB" xml:space="preserve">
+    <value>TAB</value>
+  </data>
+  <data name="THE_EYE_TRIBE" xml:space="preserve">
+    <value>The Eye Tribe</value>
+  </data>
+  <data name="THE_EYE_TRIBE_ACTIVATION_ERROR" xml:space="preserve">
+    <value>TheEyeTribe GazeManager-i işledip bolmady! Serweriň işleýändigini we enjamyň birikdirilendigini barlap, täzeden synanyşyň.</value>
+  </data>
+  <data name="THE_EYE_TRIBE_NOT_CALIBRATED" xml:space="preserve">
+    <value>TheEyeTribe kalibrlenmedi. Kalibrleme tamamlanýança hiç hili maglumat gelmez.</value>
+  </data>
+  <data name="THE_EYE_TRIBE_UNABLE_TO_CALIBRATE_NO_ENGINE" xml:space="preserve">
+    <value>EyeTribe programmasy ýoklugy sebäpli kalibrlemäni başlap bolmaýar.</value>
+  </data>
+  <data name="THEME_LABEL" xml:space="preserve">
+    <value>Tema:</value>
+  </data>
+  <data name="TIME_UNTIL_POINT_BECOMES_IRRELEVENT_LABEL" xml:space="preserve">
+    <value>Nokadyň güýjüni ýitirýänçä wagt (ms):</value>
+  </data>
+  <data name="HIDE_CURSOR_LABEL" xml:space="preserve">
+    <value>Kursory gizle</value>
+  </data>
+  <data name="TITLE_CASE" xml:space="preserve">
+    <value>Sözler baş harp bilen</value>
+  </data>
+  <data name="TOBII_EYEX" xml:space="preserve">
+    <value>Tobii EyeX</value>
+  </data>
+  <data name="TOBII_EYEX_CALIBRATION_SUCCESS" xml:space="preserve">
+    <value>Kalibrleme tamamlandy ýa-da ýatyryldy, ýöne hemme zat ýene işleýär!</value>
+  </data>
+  <data name="TOBII_PCEYE_GO" xml:space="preserve">
+    <value>Tobii PCEye Go</value>
+  </data>
+  <data name="TOBII_REX" xml:space="preserve">
+    <value>Tobii REX</value>
+  </data>
+  <data name="TONE_SOUND_1" xml:space="preserve">
+    <value>Äheň 1</value>
+  </data>
+  <data name="TONE_SOUND_2" xml:space="preserve">
+    <value>Äheň 2</value>
+  </data>
+  <data name="TONE_SOUND_3" xml:space="preserve">
+    <value>Äheň 3</value>
+  </data>
+  <data name="TONE_SOUND_4" xml:space="preserve">
+    <value>Äheň 4</value>
+  </data>
+  <data name="TRIGGER_PRESSED_AGAIN" xml:space="preserve">
+    <value>Işlediji düwme ýene basyldy</value>
+  </data>
+  <data name="TRIGGER_RELEASED" xml:space="preserve">
+    <value>Işlediji düwme goýberildi</value>
+  </data>
+  <data name="TRIGGER_WITHOUT_POSITION_ERROR" xml:space="preserve">
+    <value>Ünsüňizi nirä gönükdirýändigiňizi kesgitläp bilemok. Giriş enjamynda näsazlyk barmy? Ol birikdirilenmi, açykmy, kalibrlenenmi?</value>
+  </data>
+  <data name="UNABLE_TO_DETERMINE_CURRENT_ELEVATION" xml:space="preserve">
+    <value>Häzirki ygtyýar derejesini kesgitläp bolmady.</value>
+  </data>
+  <data name="UNABLE_TO_SET_VOICE_WARNING" xml:space="preserve">
+    <value>Sesi '{0}' edip saýlamakda näsazlyk ýüze çykdy{1}</value>
+  </data>
+  <data name="UNKNOWN_CALIBRATION_ERROR" xml:space="preserve">
+    <value>Näme-de bolsa nädogry boldy, ýöne näme bolandygyny bilemok. Žurnallary barlaň</value>
+  </data>
+  <data name="UP" xml:space="preserve">
+    <value>Ýokary</value>
+  </data>
+  <data name="UP_ARROW_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>ÝOKARY
+OK</value>
+  </data>
+  <data name="UPDATE_AVAILABLE" xml:space="preserve">
+    <value>TÄZELENME BAR!</value>
+  </data>
+  <data name="UPPER_CASE" xml:space="preserve">
+    <value>Hemmesi baş harp bilen</value>
+  </data>
+  <data name="URL_DOWNLOAD_PROMPT" xml:space="preserve">
+    <value>Iň täze wersiýany ({0}) ýüklemek üçin www.optikey.org saýtyna giriň
+Täzelenmeleri barlamagy dolandyryş merkezinde (ALT + M) öçürip bilersiňiz.</value>
+  </data>
+  <data name="VERIFY_RESTART" xml:space="preserve">
+    <value>Optikey-i täzeden açaýynmy?</value>
+  </data>
+  <data name="VERSION_DESCRIPTION" xml:space="preserve">
+    <value>Wersiýa: {0}</value>
+  </data>
+  <data name="VERTICAL_FILL_LABEL" xml:space="preserve">
+    <value>Dikligine dolduryş (ekranyň %-i hökmünde):</value>
+  </data>
+  <data name="VISUALS" xml:space="preserve">
+    <value>Görnüş</value>
+  </data>
+  <data name="VOICE_COMES_FROM_SETTINGS" xml:space="preserve">
+    <value> (sazlamalardan)</value>
+  </data>
+  <data name="VOICE_LABEL" xml:space="preserve">
+    <value>Ses:</value>
+  </data>
+  <data name="VOLUME_LABEL" xml:space="preserve">
+    <value>Sesiň gatylygy:</value>
+  </data>
+  <data name="WEBSITE_DESCRIPTION" xml:space="preserve">
+    <value>Web saýt: www.optikey.org</value>
+  </data>
+  <data name="WIN" xml:space="preserve">
+    <value>WIN</value>
+  </data>
+  <data name="WINDOW_TITLE" xml:space="preserve">
+    <value>Optikey v{0}</value>
+  </data>
+  <data name="WORDS" xml:space="preserve">
+    <value>Sözler</value>
+  </data>
+  <data name="YES" xml:space="preserve">
+    <value>HAWA</value>
+  </data>
+  <data name="YESNO" xml:space="preserve">
+    <value>HAWA/ÝOK</value>
+  </data>
+  <data name="ALPHA_LAYOUT" xml:space="preserve">
+    <value>Harplar</value>
+  </data>
+  <data name="HIGH" xml:space="preserve">
+    <value>Ýokary</value>
+  </data>
+  <data name="LOW" xml:space="preserve">
+    <value>Pes</value>
+  </data>
+  <data name="MEDIUM" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="NONE" xml:space="preserve">
+    <value>Ýok</value>
+  </data>
+  <data name="TOBII_EYEX_DATA_STREAM_PROCESSING_LEVEL" xml:space="preserve">
+    <value>Giriş enjamynyň maglumat işleýiş derejesi:</value>
+  </data>
+  <data name="GERMAN_GERMANY" xml:space="preserve">
+    <value>Nemes dili (Germaniýa) / Deutsch (Deutschland)</value>
+  </data>
+  <data name="UI_LANGUAGE_DESCRIPTION" xml:space="preserve">
+    <value>Interfeýsiň dili: {0}</value>
+  </data>
+  <data name="UI_LANGUAGE_LABEL" xml:space="preserve">
+    <value>Interfeýsiň dili:</value>
+  </data>
+  <data name="PUBLISH_VIRTUAL_KEY_CODES_FOR_CHARACTERS_LABEL" xml:space="preserve">
+    <value>Harp ýazylanda fiziki düwme basyşlaryny meňzet:</value>
+  </data>
+  <data name="DUTCH_BELGIUM" xml:space="preserve">
+    <value>Niderland dili (Belgiýa) / Nederlands (België)</value>
+  </data>
+  <data name="DUTCH_NETHERLANDS" xml:space="preserve">
+    <value>Niderland dili (Niderlandlar) / Nederlands (Nederland)</value>
+  </data>
+  <data name="FRENCH_FRANCE_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Fransuz dili
+(Fransiýa) /
+Français
+(France)</value>
+  </data>
+  <data name="GERMAN_GERMANY_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Nemes dili
+(Germaniýa) /
+Deutsch
+(Deutschland)</value>
+  </data>
+  <data name="MAGNIFY_SUPPRESSED_FOR_SCROLLING_ACTIONS_LABEL" xml:space="preserve">
+    <value>Aýlamak hereketlerinde syçan ulaldyjysyny öçür:</value>
+  </data>
+  <data name="RUSSIAN_RUSSIA_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Rus dili
+(Russiýa) /
+Русский
+(Россия)</value>
+  </data>
+  <data name="SPANISH_SPAIN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Ispan dili
+(Ispaniýa) /
+Español
+(España)</value>
+  </data>
+  <data name="DYNAMIC_KEYBOARD_LAYOUT" xml:space="preserve">
+    <value>Dinamik klawiatura menýusy</value>
+  </data>
+  <data name="CONVERSATION_BORDER_THICKNESS_LABEL" xml:space="preserve">
+    <value>Söhbet klawiaturasynyň gyrasynyň galyňlygy (çep, ýokary, sag, aşak, px):</value>
+  </data>
+  <data name="BACK_ONE" xml:space="preserve">
+    <value>BIR HARP POZ</value>
+  </data>
+  <data name="BACK_WORD" xml:space="preserve">
+    <value>SÖZI POZ</value>
+  </data>
+  <data name="SUGGESTION_1" xml:space="preserve">
+    <value>TEKLIP 1</value>
+  </data>
+  <data name="SUGGESTION_2" xml:space="preserve">
+    <value>TEKLIP 2</value>
+  </data>
+  <data name="SUGGESTION_3" xml:space="preserve">
+    <value>TEKLIP 3</value>
+  </data>
+  <data name="SUGGESTION_4" xml:space="preserve">
+    <value>TEKLIP 4</value>
+  </data>
+  <data name="SUGGESTION_5" xml:space="preserve">
+    <value>TEKLIP 5</value>
+  </data>
+  <data name="SUGGESTION_6" xml:space="preserve">
+    <value>TEKLIP 6</value>
+  </data>
+  <data name="SUGGESTION_KEYS_GROUP_LABEL" xml:space="preserve">
+    <value>Teklip düwmeleri</value>
+  </data>
+  <data name="ADD_TO_DICTIONARY" xml:space="preserve">
+    <value>SÖZLÜGE GOŞ</value>
+  </data>
+  <data name="COLLAPSE_DOCK" xml:space="preserve">
+    <value>PANELI ÝYGNA</value>
+  </data>
+  <data name="DOWN_ARROW" xml:space="preserve">
+    <value>AŞAK OK</value>
+  </data>
+  <data name="F1" xml:space="preserve">
+    <value>F1</value>
+  </data>
+  <data name="F10" xml:space="preserve">
+    <value>F10</value>
+  </data>
+  <data name="F11" xml:space="preserve">
+    <value>F11</value>
+  </data>
+  <data name="F12" xml:space="preserve">
+    <value>F12</value>
+  </data>
+  <data name="F13" xml:space="preserve">
+    <value>F13</value>
+  </data>
+  <data name="F14" xml:space="preserve">
+    <value>F14</value>
+  </data>
+  <data name="F15" xml:space="preserve">
+    <value>F15</value>
+  </data>
+  <data name="F16" xml:space="preserve">
+    <value>F16</value>
+  </data>
+  <data name="F17" xml:space="preserve">
+    <value>F17</value>
+  </data>
+  <data name="F18" xml:space="preserve">
+    <value>F18</value>
+  </data>
+  <data name="F19" xml:space="preserve">
+    <value>F19</value>
+  </data>
+  <data name="F2" xml:space="preserve">
+    <value>F2</value>
+  </data>
+  <data name="F3" xml:space="preserve">
+    <value>F3</value>
+  </data>
+  <data name="F4" xml:space="preserve">
+    <value>F4</value>
+  </data>
+  <data name="F5" xml:space="preserve">
+    <value>F5</value>
+  </data>
+  <data name="F6" xml:space="preserve">
+    <value>F6</value>
+  </data>
+  <data name="F7" xml:space="preserve">
+    <value>F7</value>
+  </data>
+  <data name="F8" xml:space="preserve">
+    <value>F8</value>
+  </data>
+  <data name="F9" xml:space="preserve">
+    <value>F9</value>
+  </data>
+  <data name="LEFT_ARROW" xml:space="preserve">
+    <value>ÇEP OK</value>
+  </data>
+  <data name="RIGHT_ARROW" xml:space="preserve">
+    <value>SAG OK</value>
+  </data>
+  <data name="UP_ARROW" xml:space="preserve">
+    <value>ÝOKARY OK</value>
+  </data>
+  <data name="CLICK_AND_DRAG" xml:space="preserve">
+    <value>BASYP SÜÝRE</value>
+  </data>
+  <data name="CURRENCIES_1" xml:space="preserve">
+    <value>PUL BIRLIKLERI 1</value>
+  </data>
+  <data name="CURRENCIES_2" xml:space="preserve">
+    <value>PUL BIRLIKLERI 2</value>
+  </data>
+  <data name="DECREASE_OPACITY" xml:space="preserve">
+    <value>DURULYGY ARTDYR</value>
+  </data>
+  <data name="DIACRITICS_1" xml:space="preserve">
+    <value>DIAKRITIKA 1</value>
+  </data>
+  <data name="DIACRITICS_2" xml:space="preserve">
+    <value>DIAKRITIKA 2</value>
+  </data>
+  <data name="DIACRITICS_3" xml:space="preserve">
+    <value>DIAKRITIKA 3</value>
+  </data>
+  <data name="EXPAND_DOCK" xml:space="preserve">
+    <value>PANELI GIŇELT</value>
+  </data>
+  <data name="EXPAND_DOWN" xml:space="preserve">
+    <value>AŞAK GIŇELT</value>
+  </data>
+  <data name="EXPAND_DOWN_AND_LEFT" xml:space="preserve">
+    <value>AŞAK WE ÇEPE GIŇELT</value>
+  </data>
+  <data name="EXPAND_DOWN_AND_RIGHT" xml:space="preserve">
+    <value>AŞAK WE SAGA GIŇELT</value>
+  </data>
+  <data name="EXPAND_LEFT" xml:space="preserve">
+    <value>ÇEPE GIŇELT</value>
+  </data>
+  <data name="EXPAND_RIGHT" xml:space="preserve">
+    <value>SAGA GIŇELT</value>
+  </data>
+  <data name="EXPAND_UP" xml:space="preserve">
+    <value>ÝOKARY GIŇELT</value>
+  </data>
+  <data name="EXPAND_UP_AND_LEFT" xml:space="preserve">
+    <value>ÝOKARY WE ÇEPE GIŇELT</value>
+  </data>
+  <data name="EXPAND_UP_AND_RIGHT" xml:space="preserve">
+    <value>ÝOKARY WE SAGA GIŇELT</value>
+  </data>
+  <data name="INCREASE_OPACITY" xml:space="preserve">
+    <value>DURULYGY AZALT</value>
+  </data>
+  <data name="NUMBERS_SYMBOLS_1" xml:space="preserve">
+    <value>SANLAR WE NYŞANLAR 1</value>
+  </data>
+  <data name="NUMBERS_SYMBOLS_2" xml:space="preserve">
+    <value>SANLAR WE NYŞANLAR 2</value>
+  </data>
+  <data name="NUMBERS_SYMBOLS_3" xml:space="preserve">
+    <value>SANLAR WE NYŞANLAR 3</value>
+  </data>
+  <data name="PHYSICAL_KEYS" xml:space="preserve">
+    <value>FIZIKI DÜWMELER</value>
+  </data>
+  <data name="SIZE_AND_POSITION" xml:space="preserve">
+    <value>ÖLÇEG WE ÝERI</value>
+  </data>
+  <data name="MAGNETIC_CURSOR" xml:space="preserve">
+    <value>MAGNIT KURSOR</value>
+  </data>
+  <data name="MIDDLE_CLICK" xml:space="preserve">
+    <value>ORTA BASYŞ</value>
+  </data>
+  <data name="MIDDLE_DOWN_UP" xml:space="preserve">
+    <value>ORTA BAS/GOÝBER</value>
+  </data>
+  <data name="MOVE_AMOUNT_IN_PIXEL" xml:space="preserve">
+    <value>SÜÝŞÜRMEK MUKDARY (PIKSEL)</value>
+  </data>
+  <data name="ADJUST_AMOUNT_IN_PIXELS" xml:space="preserve">
+    <value>ÜÝTGETMEK MUKDARY (PIKSEL)</value>
+  </data>
+  <data name="CONVERSATION_ALPHA_1" xml:space="preserve">
+    <value>SÖHBET HARPLARY 1</value>
+  </data>
+  <data name="CONVERSATION_NUMERIC_AND_SYMBOLS" xml:space="preserve">
+    <value>SÖHBET SANLARY WE NYŞANLARY</value>
+  </data>
+  <data name="JUMP_DOWN" xml:space="preserve">
+    <value>AŞAK BÖK</value>
+  </data>
+  <data name="JUMP_DOWN_AND_LEFT" xml:space="preserve">
+    <value>AŞAK WE ÇEPE BÖK</value>
+  </data>
+  <data name="JUMP_DOWN_AND_RIGHT" xml:space="preserve">
+    <value>AŞAK WE SAGA BÖK</value>
+  </data>
+  <data name="JUMP_LEFT" xml:space="preserve">
+    <value>ÇEPE BÖK</value>
+  </data>
+  <data name="JUMP_RIGHT" xml:space="preserve">
+    <value>SAGA BÖK</value>
+  </data>
+  <data name="JUMP_UP" xml:space="preserve">
+    <value>ÝOKARY BÖK</value>
+  </data>
+  <data name="JUMP_UP_AND_LEFT" xml:space="preserve">
+    <value>ÝOKARY WE ÇEPE BÖK</value>
+  </data>
+  <data name="JUMP_UP_AND_RIGHT" xml:space="preserve">
+    <value>ÝOKARY WE SAGA BÖK</value>
+  </data>
+  <data name="LEFT_CLICK" xml:space="preserve">
+    <value>ÇEP BASYŞ</value>
+  </data>
+  <data name="LEFT_DOUBLE_CLICK" xml:space="preserve">
+    <value>ÇEP IKI BASYŞ</value>
+  </data>
+  <data name="LEFT_DOWN_UP" xml:space="preserve">
+    <value>ÇEP BAS/GOÝBER</value>
+  </data>
+  <data name="MOVE_DOWN" xml:space="preserve">
+    <value>AŞAK SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_DOWN_AND_LEFT" xml:space="preserve">
+    <value>AŞAK WE ÇEPE SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_DOWN_AND_RIGHT" xml:space="preserve">
+    <value>AŞAK WE SAGA SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_LEFT" xml:space="preserve">
+    <value>ÇEPE SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_RIGHT" xml:space="preserve">
+    <value>SAGA SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_TO" xml:space="preserve">
+    <value>ŞU ÝERE SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_UP" xml:space="preserve">
+    <value>ÝOKARY SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_UP_AND_LEFT" xml:space="preserve">
+    <value>ÝOKARY WE ÇEPE SÜÝŞÜR</value>
+  </data>
+  <data name="MOVE_UP_AND_RIGHT" xml:space="preserve">
+    <value>ÝOKARY WE SAGA SÜÝŞÜR</value>
+  </data>
+  <data name="MULTI_KEY_SELECTION_UPPER_CASE" xml:space="preserve">
+    <value>KÖP DÜWMELI SAÝLAW</value>
+  </data>
+  <data name="NUM_LK" xml:space="preserve">
+    <value>NUM LK</value>
+  </data>
+  <data name="PG_DN" xml:space="preserve">
+    <value>PG DN</value>
+  </data>
+  <data name="PG_UP" xml:space="preserve">
+    <value>PG UP</value>
+  </data>
+  <data name="PRNT_SCR" xml:space="preserve">
+    <value>PRNT SCR</value>
+  </data>
+  <data name="REPEAT_LAST" xml:space="preserve">
+    <value>SOŇKUSYNY GAÝTALA</value>
+  </data>
+  <data name="RIGHT_CLICK" xml:space="preserve">
+    <value>SAG BASYŞ</value>
+  </data>
+  <data name="RIGHT_DOWN_UP" xml:space="preserve">
+    <value>SAG BAS/GOÝBER</value>
+  </data>
+  <data name="SCRN_LK" xml:space="preserve">
+    <value>SCR LK</value>
+  </data>
+  <data name="SCROLL_AMOUNT_IN_CLICKS" xml:space="preserve">
+    <value>AÝLAMAK MUKDARY (ÄDIM)</value>
+  </data>
+  <data name="SCROLL_DOWN" xml:space="preserve">
+    <value>AŞAK AÝLA</value>
+  </data>
+  <data name="SCROLL_LEFT" xml:space="preserve">
+    <value>ÇEPE AÝLA</value>
+  </data>
+  <data name="SCROLL_RIGHT" xml:space="preserve">
+    <value>SAGA AÝLA</value>
+  </data>
+  <data name="SCROLL_UP" xml:space="preserve">
+    <value>ÝOKARY AÝLA</value>
+  </data>
+  <data name="SHRINK_DOWN" xml:space="preserve">
+    <value>AŞAK DARALT</value>
+  </data>
+  <data name="SHRINK_DOWN_AND_LEFT" xml:space="preserve">
+    <value>AŞAK WE ÇEPE DARALT</value>
+  </data>
+  <data name="SHRINK_DOWN_AND_RIGHT" xml:space="preserve">
+    <value>AŞAK WE SAGA DARALT</value>
+  </data>
+  <data name="SHRINK_LEFT" xml:space="preserve">
+    <value>ÇEPE DARALT</value>
+  </data>
+  <data name="SHRINK_RIGHT" xml:space="preserve">
+    <value>SAGA DARALT</value>
+  </data>
+  <data name="SHRINK_UP" xml:space="preserve">
+    <value>ÝOKARY DARALT</value>
+  </data>
+  <data name="SHRINK_UP_AND_LEFT" xml:space="preserve">
+    <value>ÝOKARY WE ÇEPE DARALT</value>
+  </data>
+  <data name="SHRINK_UP_AND_RIGHT" xml:space="preserve">
+    <value>ÝOKARY WE SAGA DARALT</value>
+  </data>
+  <data name="CHANGE_KEYBOARD_KEY_GROUP" xml:space="preserve">
+    <value>KLAWIATURANY ÇALYŞÝAN DÜWMELER:</value>
+  </data>
+  <data name="DOCK_ACTIONS_KEY_GROUP" xml:space="preserve">
+    <value>PANEL HEREKETLERINIŇ DÜWMELERI:</value>
+  </data>
+  <data name="INDIVIDUAL_KEY_FIXATION_TIME_TO_COMPLETE_LABEL" xml:space="preserve">
+    <value>Aýry düwmeler üçin seredip durmaly wagtlar (ms):</value>
+  </data>
+  <data name="LANGUAGES_KEY_GROUP" xml:space="preserve">
+    <value>DILI ÇALYŞÝAN DÜWMELER:</value>
+  </data>
+  <data name="LANGUAGE_UPPER_CASE" xml:space="preserve">
+    <value>DIL</value>
+  </data>
+  <data name="MISC_ACTIONS_KEY_GROUP" xml:space="preserve">
+    <value>BAŞGA DÜWMELER:</value>
+  </data>
+  <data name="MODIFIER_KEYS_KEY_GROUP" xml:space="preserve">
+    <value>ÜÝTGEDIJI DÜWMELER:</value>
+  </data>
+  <data name="MOUSE_DO_AT_CURRENT_LOCATION_KEY_GROUP" xml:space="preserve">
+    <value>SYÇAN (HÄZIRKI ÝERDE) DÜWMELERI:</value>
+  </data>
+  <data name="MOUSE_DO_AT_POINT_KEY_GROUP" xml:space="preserve">
+    <value>SYÇAN (NOKATDA) DÜWMELERI:</value>
+  </data>
+  <data name="MOUSE_MISC_KEY_GROUP" xml:space="preserve">
+    <value>SYÇAN (BAŞGA) DÜWMELERI:</value>
+  </data>
+  <data name="MOVE_AND_RESIZE_KEY_GROUP" xml:space="preserve">
+    <value>SÜÝŞÜRMEK WE ÖLÇEGI ÜÝTGETMEK DÜWMELERI:</value>
+  </data>
+  <data name="PHYSICAL_KEYS_KEY_GROUP" xml:space="preserve">
+    <value>FIZIKI DÜWMELER:</value>
+  </data>
+  <data name="SUGGESTION_KEYS_KEY_GROUP" xml:space="preserve">
+    <value>TEKLIP DÜWMELERI:</value>
+  </data>
+  <data name="KEY_FIXATION_TIME_TO_COMPLETE_ON_INDIVIDUAL_KEYS" xml:space="preserve">
+    <value>Aýry düwmeler üçin tamamlamak wagtyny görkeziň:</value>
+  </data>
+  <data name="GREEK_GREECE" xml:space="preserve">
+    <value>Grek dili (Gresiýa) / Ελληνικά (Ελλάδα)</value>
+  </data>
+  <data name="MANAGEMENT_CONSOLE" xml:space="preserve">
+    <value>Dolandyryş merkezi (Sazlamalar)</value>
+  </data>
+  <data name="QUIT_TITLE_CASE" xml:space="preserve">
+    <value>Çyk</value>
+  </data>
+  <data name="GEORGIAN_GEORGIA" xml:space="preserve">
+    <value>Gruzin dili (Gruziýa) / ქართული (საქართველო)</value>
+  </data>
+  <data name="GEORGIAN_GEORGIA_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Gruzin dili
+(Gruziýa) /
+ქართული
+(საქართველო)</value>
+  </data>
+  <data name="GREEK_GREECE_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Grek dili
+(Gresiýa) /
+Ελληνικά
+(Ελλάδα)</value>
+  </data>
+  <data name="CROATIAN_CROATIA" xml:space="preserve">
+    <value>Horwat dili (Horwatiýa) / Hrvatski (Hrvatska)</value>
+  </data>
+  <data name="CROATIAN_CROATIA_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Horwat dili
+(Horwatiýa) /
+Hrvatski
+(Hrvatska)</value>
+  </data>
+  <data name="DUTCH_BELGIUM_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Niderland dili
+(Belgiýa) /
+Nederlands
+(België)</value>
+  </data>
+  <data name="DUTCH_NETHERLANDS_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Niderland dili
+(Niderlandlar) /
+Nederlands
+(Nederland)</value>
+  </data>
+  <data name="SUPPRESS_MODIFIERS_FOR_ALL_MOUSE_ACTIONS" xml:space="preserve">
+    <value>Syçanyň ähli hereketlerinde üýtgediji düwmeleri öçür:</value>
+  </data>
+  <data name="ENGLISH_CANADA_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Iňlis dili
+(Kanada) /
+English
+(Canada)</value>
+  </data>
+  <data name="ENGLISH_UK_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Iňlis dili
+(B. Britaniýa) /
+English
+(UK)</value>
+  </data>
+  <data name="ENGLISH_US_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Iňlis dili
+(ABŞ) /
+English
+(US)</value>
+  </data>
+  <data name="CATALAN_SPAIN" xml:space="preserve">
+    <value>Katalan dili (Ispaniýa) / Català (Espanya)</value>
+  </data>
+  <data name="CATALAN_SPAIN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Katalan dili
+(Ispaniýa) /
+Català
+(Espanya)</value>
+  </data>
+  <data name="TURKISH_TURKEY" xml:space="preserve">
+    <value>Türk dili (Türkiýe) / Türkçe (Türkiye)</value>
+  </data>
+  <data name="TURKISH_TURKEY_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Türk dili
+(Türkiýe) /
+Türkçe
+(Türkiye)</value>
+  </data>
+  <data name="ITALIAN_ITALY" xml:space="preserve">
+    <value>Italýan dili (Italiýa) / Italiano (Italia)</value>
+  </data>
+  <data name="ITALIAN_ITALY_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Italýan dili
+(Italiýa) /
+Italiano
+(Italia)</value>
+  </data>
+  <data name="KOREAN_KOREA" xml:space="preserve">
+    <value>Koreý dili (Koreýa) / 한국어 (한국)</value>
+  </data>
+  <data name="KOREAN_KOREA_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Koreý dili
+(Koreýa) /
+한국어
+(한국)</value>
+  </data>
+  <data name="SERBIAN_SERBIA" xml:space="preserve">
+    <value>Serb dili (Serbiýa) / Српски (Србија)</value>
+  </data>
+  <data name="SERBIAN_SERBIA_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Serb dili
+(Serbiýa) /
+Српски
+(Србија)</value>
+  </data>
+  <data name="SLOVENIAN_SLOVENIA" xml:space="preserve">
+    <value>Slowen dili (Sloweniýa) / Slovensko (Slovenija)</value>
+  </data>
+  <data name="SLOVENIAN_SLOVENIA_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Slowen dili
+(Sloweniýa) /
+Slovensko
+(Slovenija)</value>
+  </data>
+  <data name="MY_GAZE_CONNECT_ERROR" xml:space="preserve">
+    <value>myGaze-e birigip bolmady! Serweriň işleýändigini we enjamyň birikdirilendigini barlap, täzeden synanyşyň.</value>
+  </data>
+  <data name="VI_MYGAZE" xml:space="preserve">
+    <value>Visual Interaction myGaze</value>
+  </data>
+  <data name="CALIBRATION_FAIL_NO_MESSAGE" xml:space="preserve">
+    <value>Kalibrleme şowsuz boldy!</value>
+  </data>
+  <data name="CALIBRATION_SUCCESS" xml:space="preserve">
+    <value>Kalibrleme şowly geçdi!</value>
+  </data>
+  <data name="POLISH_POLAND" xml:space="preserve">
+    <value>Polýak dili (Polşa) / Polski (Polska)</value>
+  </data>
+  <data name="POLISH_POLAND_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Polýak dili
+(Polşa) /
+Polski
+(Polska)</value>
+  </data>
+  <data name="PORTUGUESE_PORTUGAL" xml:space="preserve">
+    <value>Portugal dili (Portugaliýa) / Português (Portugal)</value>
+  </data>
+  <data name="PORTUGUESE_PORTUGAL_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Portugal dili
+(Portugaliýa) /
+Português
+(Portugal)</value>
+  </data>
+  <data name="SLOVAK_SLOVAKIA" xml:space="preserve">
+    <value>Slowak dili (Slowakiýa) / Slovenčina (Slovensko) </value>
+  </data>
+  <data name="SLOVAK_SLOVAKIA_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Slowak dili
+(Slowakiýa) /
+Slovenčina
+(Slovensko)</value>
+  </data>
+  <data name="ALIENWARE_17" xml:space="preserve">
+    <value>Alienware 17 (EyeX)</value>
+  </data>
+  <data name="STEELSERIES_SENTRY" xml:space="preserve">
+    <value>Steelseries Sentry (EyeX)</value>
+  </data>
+  <data name="TOBII_EYE_TRACKER_4C" xml:space="preserve">
+    <value>Tobii Eye Tracker 4C</value>
+  </data>
+  <data name="TOBII_PCEYE_MINI" xml:space="preserve">
+    <value>Tobii PCEye Mini</value>
+  </data>
+  <data name="TOBII_X2_30" xml:space="preserve">
+    <value>Tobii X2-30</value>
+  </data>
+  <data name="TOBII_X2_60" xml:space="preserve">
+    <value>Tobii X2-60</value>
+  </data>
+  <data name="FORCE_CAPS_LOCK" xml:space="preserve">
+    <value>Hemişe baş harp (Shift berkidilen):</value>
+  </data>
+  <data name="USE_ALPHABETICAL_KEYBOARD_LAYOUT" xml:space="preserve">
+    <value>Elipbiý tertipli klawiaturany ulan</value>
+  </data>
+  <data name="SMOOTH_WHEN_CHANGING_GAZE_TARGET" xml:space="preserve">
+    <value>Garaýyş nokady üýtgände ýumşak geçiş:</value>
+  </data>
+  <data name="TOGGLE_MANUAL_MODE" xml:space="preserve">
+    <value>Syçan bilen dolandyryş tertibini çalyş</value>
+  </data>
+  <data name="CZECH_CZECH_REPUBLIC" xml:space="preserve">
+    <value>Çeh dili (Çehiýa) / Čeština (Česko)</value>
+  </data>
+  <data name="CZECH_CZECH_REPUBLIC_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Çeh dili
+(Çehiýa) /
+Čeština
+(Česko)</value>
+  </data>
+  <data name="MANUAL_MODE_CHANGED" xml:space="preserve">
+    <value>Giriş tertibi üýtgedi</value>
+  </data>
+  <data name="MANUAL_MODE_DISABLED" xml:space="preserve">
+    <value>Syçan (el bilen) tertibi öçürildi!</value>
+  </data>
+  <data name="MANUAL_MODE_ENABLED" xml:space="preserve">
+    <value>Syçan (el bilen) tertibi açyldy!</value>
+  </data>
+  <data name="CONVERSATION_CONFIRM_ENABLE_LABEL" xml:space="preserve">
+    <value>Söhbet tassyklama klawiaturasyny aç:</value>
+  </data>
+  <data name="CONVERSATION_CONFIRM_ONLY_MODE_LABEL" xml:space="preserve">
+    <value>Diňe söhbet tassyklama tertibi:</value>
+  </data>
+  <data name="ENABLE_QUIT_KEYS_LABEL" xml:space="preserve">
+    <value>Çykyş düwmelerini aç:</value>
+  </data>
+  <data name="USE_SIMPLIFIED_KEYBOARD_LAYOUT" xml:space="preserve">
+    <value>Ýönekeýleşdirilen klawiaturany ulan</value>
+  </data>
+  <data name="BROWSER_BACK_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Brauzer
+yza</value>
+  </data>
+  <data name="BROWSER_FORWARD_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Brauzer
+öňe</value>
+  </data>
+  <data name="BROWSER_HOME_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Brauzer
+baş sahypa</value>
+  </data>
+  <data name="BROWSER_SEARCH_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Brauzer
+gözleg</value>
+  </data>
+  <data name="WEB_BROWSING_LAYOUT" xml:space="preserve">
+    <value>Internet</value>
+  </data>
+  <data name="WEB_BROWSING_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Internet
+brauzer</value>
+  </data>
+  <data name="MARYTTS_ENABLED_LABEL" xml:space="preserve">
+    <value>MaryTTS ses sintezatoryny ulan:</value>
+  </data>
+  <data name="MARYTTS_VOICE_LABEL" xml:space="preserve">
+    <value>MaryTTS sesi:</value>
+  </data>
+  <data name="MARYTTS_LOCATION_LABEL" xml:space="preserve">
+    <value>MaryTTS ýerleşýän ýeri (marytts-server.bat):</value>
+  </data>
+  <data name="MARYTTS_LOCATION_FIND_LABEL" xml:space="preserve">
+    <value>Tap</value>
+  </data>
+  <data name="MARYTTS_LOCATION_ERROR_LABEL" xml:space="preserve">
+    <value>ÝALŇYŞLYK: dogry 'marytts-server.bat' faýly saýlanmady. Täzeden synanyşyň.</value>
+  </data>
+  <data name="BASIC_SUGGESTION" xml:space="preserve">
+    <value>Ýönekeý</value>
+  </data>
+  <data name="NGRAM_SUGGESTION" xml:space="preserve">
+    <value>NGram</value>
+  </data>
+  <data name="PRESAGE_SUGGESTION" xml:space="preserve">
+    <value>Presage</value>
+  </data>
+  <data name="SUGGESTION_METHOD" xml:space="preserve">
+    <value>Teklip usuly:</value>
+  </data>
+  <data name="MARYTTS_UNAVAILABLE" xml:space="preserve">
+    <value>MaryTTS elýeterli däl</value>
+  </data>
+  <data name="PRESAGE_UNAVAILABLE" xml:space="preserve">
+    <value>Presage söz çaklaýjysy elýeterli däl</value>
+  </data>
+  <data name="USING_DEFAULT_SUGGESTION_METHOD" xml:space="preserve">
+    <value>Teklip usuly şeýle bellendi: {0}.
+Ony yzyna
+Dolandyryş merkezinde (ALT + M) üýtgedip bilersiňiz.</value>
+  </data>
+  <data name="USING_DEFAULT_VOICE" xml:space="preserve">
+    <value>Gürleýiş sesi ulgamyň sesine bellendi: {0}.
+MaryTTS ýoluny barlap,
+sesi yzyna oňa üýtgetmegi
+Dolandyryş merkezinde (ALT + M) edip bilersiňiz.</value>
+  </data>
+  <data name="SPEECH_DELAY_LABEL" xml:space="preserve">
+    <value>Gürlemezden öňki garaşma (ms):</value>
+  </data>
+  <data name="USE_COMMUNIKATE_KEYBOARD_LAYOUT" xml:space="preserve">
+    <value>CommuniKate klawiaturasyny ulan</value>
+  </data>
+  <data name="ENABLE_COMMUNIKATE_KEYBOARD_LAYOUT" xml:space="preserve">
+    <value>CommuniKate düwmesini aç:</value>
+  </data>
+  <data name="COMMUNIKATE_TOPPAGE_LABEL" xml:space="preserve">
+    <value>CommuniKate baş sahypasynyň obf faýly:</value>
+  </data>
+  <data name="COMMUNIKATE_TOPPAGE_LOCATION_ERROR_LABEL" xml:space="preserve">
+    <value>Nädogry faýl</value>
+  </data>
+  <data name="COMMUNIKATE_TOPPAGE_LOCATION_LABEL" xml:space="preserve">
+    <value>CommuniKate baş sahypasynyň .obz faýlynyň ýeri:</value>
+  </data>
+  <data name="PRESAGE_CONSTRUCTOR_EXCEPTION_MESSAGE" xml:space="preserve">
+    <value>Optikey Presage bilen baglanyşyk gurup bilmedi. Munuň birnäçe sebäbi bolup biler:
+    1.presage.xml faýlynda (C:\Users\USER_NAME\.presage bukjasynda) görkezilen DBFILENAME ýeri ýok - muny barlap düzediň (ýa-da Presage-i aýryp, täzeden guruň).
+    2.Presage-iň 64 bitli wersiýasy gurlupdyr (Optikey diňe 32 bitli wersiýany goldaýar) ýa-da Presage faýllary süýşürilipdir, pozulypdyr ýa-da zaýalanypdyr.
+
+Presage-i aýryp, 0.9.2 wersiýasynyň 32 bitli görnüşini guruň.
+Optikey işini dowam etmäge synanyşar, ýöne ýakyn wagtda ýapylmagy gaty mümkin.
+Indiki gezek ýapylmazlygy üçin çaklaýyş usuly NGram edilip üýtgediler.</value>
+  </data>
+  <data name="PRESAGE_CONSTRUCTOR_EXCEPTION_TITLE" xml:space="preserve">
+    <value>Presage bilen näsazlyk bar</value>
+  </data>
+  <data name="DYNAMIC_KEYBOARDS_LOCATION_LABEL" xml:space="preserve">
+    <value>Dinamik klawiaturalar bukjasy:</value>
+  </data>
+  <data name="PLUGINS_LOCATION_LABEL" xml:space="preserve">
+    <value>Goşmaçalar bukjasy:</value>
+  </data>
+  <data name="TOBII_PCEYE_GO_PLUS" xml:space="preserve">
+    <value>Tobii PCEye Plus</value>
+  </data>
+  <data name="ALPHA_2" xml:space="preserve">
+    <value>HARPLAR 2</value>
+  </data>
+  <data name="CONVERSATION_ALPHA_2" xml:space="preserve">
+    <value>SÖHBET HARPLARY 2</value>
+  </data>
+  <data name="DISCARD_CHANGED_SETTINGS" xml:space="preserve">
+    <value>Sazlamalara girizilen ähli üýtgeşmeler ýatyrylar. Dowam etmek isleýärsiňizmi?</value>
+  </data>
+  <data name="SETTINGS_CHANGED" xml:space="preserve">
+    <value>Sazlamalary ýatyr</value>
+  </data>
+  <data name="DICTIONARY_IS_PRESAGE" xml:space="preserve">
+    <value>Presage sözlügini şu ýerden üýtgedip bolmaýar.
+Onuň deslapky ýeri: "C:\Program Files\presage\share\presage\database_en.db".
+Ony SQLite format 3 faýllaryny okap bilýän programma bilen,
+meselem, mugt "DB Browser for SQLite" programmasy bilen üýtgedip bolýar.</value>
+  </data>
+  <data name="ALPHA" xml:space="preserve">
+    <value>HARPLAR</value>
+  </data>
+  <data name="ERROR_MAGNIFYING" xml:space="preserve">
+    <value>Ulaltmak wagtynda ýalňyşlyk ýüze çykdy. Ulaltmagy öçüriň we goşmaça kömek üçin Optikey bilen habarlaşyň.</value>
+  </data>
+  <data name="ERROR_TITLE" xml:space="preserve">
+    <value>Ýalňyşlyk:</value>
+  </data>
+  <data name="ATTENTION_SOUND_LABEL" xml:space="preserve">
+    <value>Üns çekmek:</value>
+  </data>
+  <data name="ENABLE_ATTENTION_KEY_LABEL" xml:space="preserve">
+    <value>Üns çekiji düwmäni aç:</value>
+  </data>
+  <data name="ENABLE_COPY_SCRATCHPAD_KEY_LABEL" xml:space="preserve">
+    <value>Ýazgy meýdançasyny göçüriji düwmäni aç:</value>
+  </data>
+  <data name="ATTENTION" xml:space="preserve">
+    <value>ÜNS BERIŇ</value>
+  </data>
+  <data name="ATTENTION_SOUND" xml:space="preserve">
+    <value>Üns çekiji ses</value>
+  </data>
+  <data name="COMMUNIKATE_DISABLED" xml:space="preserve">
+    <value>CommuniKate häzir öçürilen (QWERTY ulanyň)</value>
+  </data>
+  <data name="KEYBOARD_LAYOUT" xml:space="preserve">
+    <value>Ýazmak üçin klawiaturanyň görnüşi:</value>
+  </data>
+  <data name="USE_DEFAULT_KEYBOARD_LAYOUT" xml:space="preserve">
+    <value>Adaty klawiaturany ulan</value>
+  </data>
+  <data name="STARTUP_CRASH_TITLE" xml:space="preserve">
+    <value>Wah! Açylanda şu ýalňyşlyklar ýüze çykdy:</value>
+  </data>
+  <data name="SELECT_VOICE" xml:space="preserve">
+    <value>SES SAÝLA</value>
+  </data>
+  <data name="MORE" xml:space="preserve">
+    <value>Ýene…</value>
+  </data>
+  <data name="LANGUAGE_AND_VOICE" xml:space="preserve">
+    <value>Dil we ses</value>
+  </data>
+  <data name="LANGUAGE_AND_VOICE_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Dil
+we ses</value>
+  </data>
+  <data name="LANGUAGE_AND_VOICE_UPPER_CASE" xml:space="preserve">
+    <value>DIL WE SES</value>
+  </data>
+  <data name="MORE_UPPER_CASE" xml:space="preserve">
+    <value>ÝENE…</value>
+  </data>
+  <data name="DISPLAY_VOICES_WHEN_CHANGING_KEYBOARD_LANGUAGE" xml:space="preserve">
+    <value>Klawiaturanyň dili üýtgände sesleri görkez:</value>
+  </data>
+  <data name="LOOK_TO_SCROLL" xml:space="preserve">
+    <value>Seredip aýlamak</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_ENABLED_LABEL" xml:space="preserve">
+    <value>Seredip aýlamak esasy aýlamak usuly:</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_BOUNDS_LABEL" xml:space="preserve">
+    <value>Aýlamak nokady we çägi:</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_MODE_LABEL" xml:space="preserve">
+    <value>Ugur boýunça aýlamak tertibi:</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_CENTRE_MOUSE_WHEN_ACTIVATED_LABEL" xml:space="preserve">
+    <value>Açylanda syçany aýlamagyň başlangyç nokadyna süýşür:</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_BRING_WINDOW_TO_FRONT_WHEN_ACTIVATED_LABEL" xml:space="preserve">
+    <value>Aýlamazdan öň penjiräni öňe çykar:</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_RESUME_AFTER_CHOOSING_POINT_FOR_MOUSE_LABEL" xml:space="preserve">
+    <value>Syçan hereketlerinden soň aýlamagy awtomatik dowam et:</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_DEACTIVATE_UPON_SWITCHING_KEYBOARDS_LABEL" xml:space="preserve">
+    <value>Klawiatura çalşylanda aýlamagy togtat:</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_OVERLAY_BOUNDS_COLOR_LABEL" xml:space="preserve">
+    <value>Aýlamak çäginiň reňki:</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_OVERLAY_DEADZONE_COLOR_LABEL" xml:space="preserve">
+    <value>Hereketsiz zolagyň gyrasynyň reňki:</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_OVERLAY_BOUNDS_THICKNESS_LABEL" xml:space="preserve">
+    <value>Aýlamak çäginiň galyňlygy (0 - ýok):</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_OVERLAY_DEADZONE_THICKNESS_LABEL" xml:space="preserve">
+    <value>Hereketsiz zolagyň gyrasynyň galyňlygy (0 - ýok):</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_HORIZONTAL_DEADZONE_LABEL" xml:space="preserve">
+    <value>Hereketsiz zolagyň ini (piksel):</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_VERTICAL_DEADZONE_LABEL" xml:space="preserve">
+    <value>Hereketsiz zolagyň beýikligi (piksel):</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_BASE_SPEED_LABEL" xml:space="preserve">
+    <value>Seredip aýlamagyň tizligi:</value>
+  </data>
+  <data name="LOOK_TO_SCROLL_ACTIVE_KEY_TEXT" xml:space="preserve">
+    <value>Seredip
+aýla</value>
+  </data>
+  <data name="FRENCH_CANADA" xml:space="preserve">
+    <value>Fransuz dili (Kanada) / Français (Canada)</value>
+  </data>
+  <data name="FRENCH_CANADA_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Fransuz dili
+(Kanada) /
+Français
+(Canada)</value>
+  </data>
+  <data name="JAPANESE_JAPAN" xml:space="preserve">
+    <value>Ýapon dili (Ýaponiýa) / 日本語 (日本)</value>
+  </data>
+  <data name="JAPANESE_JAPAN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Ýapon dili
+(Ýaponiýa) /
+日本語
+(日本)</value>
+  </data>
+  <data name="COMMUNIKATE_SOUND_VOLUME_LABEL" xml:space="preserve">
+    <value>CommuniKate sesiniň gatylygy:</value>
+  </data>
+  <data name="COMMUNIKATE_SPEAK_SELECTED_LABEL" xml:space="preserve">
+    <value>Saýlananda CommuniKate düwmesiniň ýazgysyny sesli oka:</value>
+  </data>
+  <data name="COMMUNIKATE_SPEAK_SELECTED_RATE_LABEL" xml:space="preserve">
+    <value>CommuniKate düwmesiniň ýazgysyny okamagyň tizligi:</value>
+  </data>
+  <data name="COMMUNIKATE_SPEAK_SELECTED_VOLUME_LABEL" xml:space="preserve">
+    <value>CommuniKate düwmesiniň ýazgysyny okamagyň gatylygy:</value>
+  </data>
+  <data name="MANUAL_MODE_MESSAGE" xml:space="preserve">
+    <value>El bilen dolandyryş tertibine geçmek ýa-da ondan çykmak isleýändigiňize ynamyňyz barmy?</value>
+  </data>
+  <data name="MANUAL_MODE" xml:space="preserve">
+    <value>SYÇAN BILEN DOLANDYRYŞ</value>
+  </data>
+  <data name="COMMUNIKATE" xml:space="preserve">
+    <value>CommuniKate</value>
+  </data>
+  <data name="PRESAGE_DATABASE_LOCATION_LABEL" xml:space="preserve">
+    <value>Presage maglumat bazasynyň .db faýlynyň ýeri:</value>
+  </data>
+  <data name="PRESAGE_NUMBER_OF_SUGGESTIONS_LABEL" xml:space="preserve">
+    <value>Görkezilýän Presage teklipleriniň sany:</value>
+  </data>
+  <data name="AVAILABLE_PLUGINS_LABEL" xml:space="preserve">
+    <value>Elýeterli goşmaçalar</value>
+  </data>
+  <data name="PLUGINS_LABEL" xml:space="preserve">
+    <value>Goşmaçalar</value>
+  </data>
+  <data name="REFRESH_PLUGINS_BUTTON" xml:space="preserve">
+    <value>Goşmaçalary täzele</value>
+  </data>
+  <data name="RESTART" xml:space="preserve">
+    <value>Täzeden aç</value>
+  </data>
+  <data name="REFRESH_CONFIRMATION_MESSAGE" xml:space="preserve">
+    <value>Optikey-i täzeden açmak isleýändigiňize doly ynamyňyz barmy?</value>
+  </data>
+  <data name="REFRESH_MESSAGE" xml:space="preserve">
+    <value>Optikey-i täzeden açmak isleýändigiňize ynamyňyz barmy?</value>
+  </data>
+  <data name="DYNAMIC_KEYBOARD" xml:space="preserve">
+    <value>DINAMIK KLAWIATURA</value>
+  </data>
+  <data name="WEB_BROWSING" xml:space="preserve">
+    <value>INTERNET</value>
+  </data>
+  <data name="UKRAINIAN_UKRAINE" xml:space="preserve">
+    <value>Ukrain dili (Ukraina) / Українська (Україна)</value>
+  </data>
+  <data name="UKRAINIAN_UKRAINE_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Ukrain dili
+(Ukraina) /
+Українська
+(Україна)</value>
+  </data>
+  <data name="IRISBOND_DATA_STREAM_PROCESSING_LEVEL" xml:space="preserve">
+    <value>Giriş enjamynyň maglumat işleýiş derejesi:</value>
+  </data>
+  <data name="IRISBOND_DUO" xml:space="preserve">
+    <value>Irisbond Duo</value>
+  </data>
+  <data name="IRISBOND_HIRU" xml:space="preserve">
+    <value>Irisbond Hiru</value>
+  </data>
+  <data name="IRISBOND_TRACKER_COULD_NOT_BE_STARTED" xml:space="preserve">
+    <value>Irisbond enjamyny işledip bolmady.</value>
+  </data>
+  <data name="IRISBOND_TRACKER_NOT_FOUND" xml:space="preserve">
+    <value>Irisbond enjamy tapylmady. Enjamyň birikdirilişini barlap, täzeden synanyşyň.</value>
+  </data>
+  <data name="IRISBOND_CALIBRATION_COMPLETE" xml:space="preserve">
+    <value>Kalibrleme tamamlandy (şowly ýa-da şowsuz), ýöne hemme zat ýene işleýär!</value>
+  </data>
+  <data name="COPY_ALL_FROM_SCRATCHPAD" xml:space="preserve">
+    <value>Hemmesini göçür</value>
+  </data>
+  <data name="DYNAMIC_KEYBOARD_DEFINITION_INVALID" xml:space="preserve">
+    <value>Dinamik klawiaturanyň beýany nädogry</value>
+  </data>
+  <data name="DYNAMIC_KEYBOARD_HEIGHT_ABOVE_THRESHOLD" xml:space="preserve">
+    <value>Bu dinamik klawiaturanyň bellenen beýikligi gaty uly (ekranyň 95%-inden köp)</value>
+  </data>
+  <data name="RESTART_UPPERCASE" xml:space="preserve">
+    <value>Täzeden aç</value>
+  </data>
+  <data name="URDU_PAKISTAN" xml:space="preserve">
+    <value>Urdu dili (Pakistan) / اردو (پاکستان)</value>
+  </data>
+  <data name="URDU_PAKISTAN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Urdu dili
+(Pakistan) /
+اردو
+(پاکستان)</value>
+  </data>
+  <data name="DEFAULT_UILANGUAGE_TO_URDU" xml:space="preserve">
+    <value>Ýazylan urdu teksti ýazgy meýdançasynda sagdan çepe gitmegi üçin interfeýsiň dilini urdu diline çalyşmagy maslahat berýäris.
+Optikey interfeýsiň dilini awtomatik urdu dili etsinmi?</value>
+  </data>
+  <data name="FONTFAMILY_IS_NOT_COMPATIBLE_WITH_URDU_LANGUAGE" xml:space="preserve">
+    <value>Optikey-de urdu dili bilen doly gabat gelýän şrifti ulanmagy maslahat berýäris.
+Urdu dili üçin niýetlenmedik şrift ulanylsa, tekst we esasan hem sanlar nädogry görkezilip biler.
+Optikey şrifti awtomatik Nafees Web Naskh etsinmi?</value>
+  </data>
+  <data name="LANGUAGE_SPECIFIC_FONT_RECOMMENDED" xml:space="preserve">
+    <value>Bu dil üçin ýörite şrift maslahat berilýär</value>
+  </data>
+  <data name="UILANGUAGE_AND_KEYBOARDANDDICTIONARYLANGUAGE_DIFFER_TITLE" xml:space="preserve">
+    <value>Interfeýsiň dili bilen klawiatura/sözlük dili tapawutlanýar</value>
+  </data>
+  <data name="TYPE_DIACRITICS_AFTER_LETTERS" xml:space="preserve">
+    <value>Diakritik belgileri (urgy we ş.m.) harpdan soň ýaz:</value>
+  </data>
+  <data name="DEFAULT_UILANGUAGE_TO_PERSIAN" xml:space="preserve">
+    <value>Ýazylan pars teksti ýazgy meýdançasynda sagdan çepe gitmegi üçin interfeýsiň dilini pars diline çalyşmagy maslahat berýäris.
+Optikey interfeýsiň dilini awtomatik pars dili etsinmi?</value>
+  </data>
+  <data name="FONTFAMILY_IS_NOT_COMPATIBLE_WITH_PERSIAN_LANGUAGE" xml:space="preserve">
+    <value>Optikey-de pars dili bilen doly gabat gelýän şrifti ulanmagy maslahat berýäris.
+Pars dili üçin niýetlenmedik şrift ulanylsa, tekst we esasan hem sanlar nädogry görkezilip biler.
+Optikey şrifti awtomatik Nazli etsinmi?</value>
+  </data>
+  <data name="PERSIAN_IRAN" xml:space="preserve">
+    <value>Pars dili (Eýran) / فارسی (ایرانی)</value>
+  </data>
+  <data name="PERSIAN_IRAN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Pars dili
+(Eýran) /
+فارسی
+(ایرانی)</value>
+  </data>
+  <data name="FINNISH_FINLAND" xml:space="preserve">
+    <value>Fin dili (Finlýandiýa) / suomi (Suomi)</value>
+  </data>
+  <data name="FINNISH_FINLAND_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Fin dili
+ (Finlýandiýa) /
+ suomi
+ (Suomi)</value>
+  </data>
+  <data name="HEBREW_ISRAEL" xml:space="preserve">
+    <value>Iwrit dili (Ysraýyl) / עברית (ישראל)</value>
+  </data>
+  <data name="HEBREW_ISRAEL_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Iwrit dili
+(Ysraýyl) /
+עברית
+(ישראל)</value>
+  </data>
+  <data name="TOUCHSCREEN_POSITION" xml:space="preserve">
+    <value>Duýgur ekrandaky ýeri</value>
+  </data>
+  <data name="TOUCHSCREEN_POSITION_INFO" xml:space="preserve">
+    <value>Bu tertipde Optikey göz yzarlaýjy enjam bilen gönüden-göni işlemegiň ýerine duýgur ekrandan dolandyrylar. Optikey-i synap görmek ýa-da duýgur ekranda ýazmak üçin ulanmak isleseňiz, bu peýdaly bolup biler.</value>
+  </data>
+  <data name="HUNGARIAN_HUNGARY" xml:space="preserve">
+    <value>Wenger dili (Wengriýa) / Magyar (Magyarország)</value>
+  </data>
+  <data name="HUNGARIAN_HUNGARY_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Wenger dili
+(Wengriýa) /
+Magyar
+(Magyarország)</value>
+  </data>
+  <data name="ERROR_HANDLING_INPUT_SERVICE_SELECTION_RESULT" xml:space="preserve">
+    <value>Düwme saýlawy işlenende ýalňyşlyk ýüze çykdy</value>
+  </data>
+  <data name="LOAD_DICTIONARY" xml:space="preserve">
+    <value>Sözlügi ýükle</value>
+  </data>
+  <data name="LOAD_DICTIONARY_DESCRIPTION" xml:space="preserve">
+    <value>Sözleri gözden geçirmek, goşmak ýa-da pozmak üçin sözlügi ýükläň.</value>
+  </data>
+  <data name="ENABLE_PLUGINS" xml:space="preserve">
+    <value>Goşmaçalary aç</value>
+  </data>
+  <data name="FEATURES_LABEL" xml:space="preserve">
+    <value>Goşmaça mümkinçilikler</value>
+  </data>
+  <data name="CONVERSATION_OPTIONS" xml:space="preserve">
+    <value>Söhbet sazlamalary</value>
+  </data>
+  <data name="EXTRA_KEYS" xml:space="preserve">
+    <value>Goşmaça düwmeler</value>
+  </data>
+  <data name="TYPING_OPTIONS" xml:space="preserve">
+    <value>Ýazmak sazlamalary</value>
+  </data>
+  <data name="FEATURES" xml:space="preserve">
+    <value>Goşmaça mümkinçilikler</value>
+  </data>
+  <data name="VARIOUS" xml:space="preserve">
+    <value>Dürli</value>
+  </data>
+  <data name="OPTIKEY_CHAT_DESCRIPTION" xml:space="preserve">
+    <value>Optikey Chat : Aňsat aragatnaşyk</value>
+  </data>
+  <data name="OPTIKEY_MOUSE_DESCRIPTION" xml:space="preserve">
+    <value>Optikey Mouse : Kursory doly dolandyrmak</value>
+  </data>
+  <data name="OPTIKEY_SYMBOL_DESCRIPTION" xml:space="preserve">
+    <value>Optikey Symbol : Nyşanlar arkaly açyk aragatnaşyk</value>
+  </data>
+  <data name="ALIENWARE_17_INFO" xml:space="preserve">
+    <value>Munuň üçin içine gurlan Tobii göz yzarlaýjysy bolan Alienware 17 oýun noutbugy gerek</value>
+  </data>
+  <data name="GAZE_TRACKER_INFO" xml:space="preserve">
+    <value>Munuň üçin ITU Gaze Tracking Library gerek. Bu web-kamera we wideokamera ýaly adaty enjamlar bilen göz yzarlamak üçin açyk çeşmeli platforma.</value>
+  </data>
+  <data name="IRISBOND_DUO_INFO" xml:space="preserve">
+    <value>Optikey-i Irisbond Duo göz yzarlaýjysy bilen ulanmakçy bolsaňyz, Irisbond Duo draýwerleriniň gurlandygyna göz ýetiriň. Olary https://www.irisbond.com/en/producto/irisbond-duo-2 salgysyndan ýükläp bilersiňiz.</value>
+  </data>
+  <data name="IRISBOND_HIRU_INFO" xml:space="preserve">
+    <value></value>
+  </data>
+  <data name="MOUSE_POSITION_INFO" xml:space="preserve">
+    <value>Bu tertipde Optikey göz yzarlaýjy enjam bilen gönüden-göni işlemegiň ýerine syçanyň kursoryny giriş hökmünde ulanar. Optikey-i synap görmek ýa-da ony kelle syçany ýaly başga giriş enjamy ýa-da bu sanawda ýok göz yzarlaýjy bilen ulanmak isleseňiz, bu peýdaly bolup biler.</value>
+  </data>
+  <data name="TOBII_ASSISTIVE_INFO" xml:space="preserve">
+    <value>Optikey-i kömekçi göz yzarlaýjy bilen ulanmak üçin Windows Control-yň täze wersiýasy ýa-da Tobii Eye Tracking hereketlendirijisi gerek. Tobii Windows Control programmasynyň köne wersiýasyny (Tobii Gaze Interaction sazlamalary bilen) ulanmaly bolsaňyz, Optikey-i syçanyň ýeri arkaly dolandyrmaly bolarsyňyz.</value>
+  </data>
+  <data name="TOBII_EYEX_INFO" xml:space="preserve">
+    <value>Bu saýlaw islendik Tobii Gaming göz yzarlaýjysy (5, 4C, EyeX, Alienware, Steelseries we ş.m.) bilen işleýär</value>
+  </data>
+  <data name="VI_MYGAZE_INFO" xml:space="preserve">
+    <value>Visual Interaction myGaze diňe myGaze müşderi draýwerleri öň gurlan bolsa goldanýar, olary indi ýükläp bolmaýar. Bu draýwerler gurlan däl bolsa, 'syçanyň ýeri' saýlawyny saýlaň we kursory süýşürmek üçin Optikey-i myGaze EyeMousePlay programmasy bilen bilelikde ulanyň.</value>
+  </data>
+  <data name="OPACITY_LABEL" xml:space="preserve">
+    <value>Dykyzlyk:</value>
+  </data>
+  <data name="ALLOW_MULTIPLE_INSTANCES" xml:space="preserve">
+    <value>Bu Optikey programmasynyň birnäçe nusgasyny bir wagtda işletmäge rugsat ber:</value>
+  </data>
+  <data name="TOP" xml:space="preserve">
+    <value>Ýokary</value>
+  </data>
+  <data name="DOCK_POSITION_LABEL" xml:space="preserve">
+    <value>Paneliň ýeri:</value>
+  </data>
+  <data name="FLOATING_POSITION_LABEL" xml:space="preserve">
+    <value>Erkin ýeri (çep, ýokary, ini, beýikligi):</value>
+  </data>
+  <data name="TRANSLATION_TARGET_LANGUAGE_LABEL" xml:space="preserve">
+    <value>Terjime ediljek dil:</value>
+  </data>
+  <data name="ERROR_DURING_TRANSLATION" xml:space="preserve">
+    <value>Teksti terjime edende ýalňyşlyk ýüze çykdy</value>
+  </data>
+  <data name="TRANSLATE" xml:space="preserve">
+    <value>Terjime et</value>
+  </data>
+  <data name="ENABLE_OVERRIDE_TRANSLATION_API_KEY_LABEL" xml:space="preserve">
+    <value>Başga Yandex Translation API açaryny ulanmalymy?</value>
+  </data>
+  <data name="OVERRIDDEN_TRANSLATION_API_KEY_LABEL" xml:space="preserve">
+    <value>API açary:</value>
+  </data>
+  <data name="ENABLE_TRANSLATION_KEY_LABEL" xml:space="preserve">
+    <value>Terjime düwmesini aç: (terjime awtomatik göçürilýär)</value>
+  </data>
+  <data name="TOBII_EYE_TRACKER_5" xml:space="preserve">
+    <value>Tobii Eye Tracker 5</value>
+  </data>
+  <data name="GAZE_SMOOTHING_LEVEL" xml:space="preserve">
+    <value>Programmada ýumşatmak derejesi:</value>
+  </data>
+  <data name="HINDI_INDIA" xml:space="preserve">
+    <value>Hindi dili (Hindistan) / हिन्दी (भारत)</value>
+  </data>
+  <data name="HINDI_INDIA_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hindi dili
+(Hindistan) /
+हिन्दी
+(भारत)</value>
+  </data>
+  <data name="ENABLE_RESIZE_WITH_MOUSE" xml:space="preserve">
+    <value>Ölçegi syçan bilen üýtgetmäge rugsat ber:</value>
+  </data>
+  <data name="TOBII_PCEYE_5" xml:space="preserve">
+    <value>Tobii PCEye 5</value>
+  </data>
+  <data name="GAZE_INDICATOR_SIZE" xml:space="preserve">
+    <value>Garaýyş görkezijisiniň ölçegi</value>
+  </data>
+  <data name="GAZE_INDICATOR_STYLE" xml:space="preserve">
+    <value>Garaýyş görkezijisiniň görnüşi</value>
+  </data>
+  <data name="SUPPRESS_TRIGGER_WARNING" xml:space="preserve">
+    <value>Işlediji basylanda garaýyş tapylmasa, duýduryş görkezme</value>
+  </data>
+  <data name="GAMEPAD_XINPUT_BUTTON" xml:space="preserve">
+    <value>Geýmpad düwmesi (XInput)</value>
+  </data>
+  <data name="GAMEPAD_DIRECTINPUT_BUTTON" xml:space="preserve">
+    <value>Geýmpad düwmesi (DirectInput)</value>
+  </data>
+  <data name="KEY_SELECTION_GAMEPAD_BUTTON_LABEL" xml:space="preserve">
+    <value>Düwme saýlamak üçin geýmpad düwmesi:</value>
+  </data>
+  <data name="POINT_SELECTION_GAMEPAD_BUTTON_LABEL" xml:space="preserve">
+    <value>Nokat saýlamak üçin geýmpad düwmesi:</value>
+  </data>
+  <data name="KEY_SELECTION_GAMEPAD_SLOT_LABEL" xml:space="preserve">
+    <value>Düwme saýlamak üçin geýmpad:</value>
+  </data>
+  <data name="GAMEPAD_CONNECTED_IN_PARENTHESES" xml:space="preserve">
+    <value>(birikdirilen)</value>
+  </data>
+  <data name="KEY_SELECTION_GAMEPAD_CONTROLLER_LABEL" xml:space="preserve">
+    <value>Düwme saýlamak üçin geýmpad:</value>
+  </data>
+  <data name="ALL_DIRECTINPUT_CONTROLLERS" xml:space="preserve">
+    <value>Ähli DirectInput geýmpadlary</value>
+  </data>
+  <data name="POINT_SELECTION_GAMEPAD_SLOT_LABEL" xml:space="preserve">
+    <value>Nokat saýlamak üçin geýmpad:</value>
+  </data>
+  <data name="POINT_SELECTION_GAMEPAD_CONTROLLER_LABEL" xml:space="preserve">
+    <value>Nokat saýlamak üçin geýmpad</value>
+  </data>
+  <data name="CONTROLLER_ENABLE_REPEATS" xml:space="preserve">
+    <value>Basyp saklananda basyşy gaýtala</value>
+  </data>
+  <data name="CONTROLLER_FIRST_REPEAT_TIME" xml:space="preserve">
+    <value>Birinji gaýtalamaga çenli garaşma (ms)</value>
+  </data>
+  <data name="CONTROLLER_NEXT_REPEAT_TIME" xml:space="preserve">
+    <value>Indiki gaýtalamalaryň arasyndaky garaşma (ms)</value>
+  </data>
+  <data name="ERROR_ACCESSING_CLIPBOARD" xml:space="preserve">
+    <value>Alyş-çalyş buferini arassalap bolmady. Bu adatça bufer başga programma tarapyndan ulanylýan wagty bolýar.</value>
+  </data>
+  <data name="ALLOW_REPEATS_LABEL" xml:space="preserve">
+    <value>Işlediji klawiaturadan daşarda basylanda düwme hereketini gaýtalamaga rugsat ber</value>
+  </data>
+  <data name="REPEAT_SOUND_LABEL" xml:space="preserve">
+    <value>Soňky düwmäni gaýtala:</value>
+  </data>
+  <data name="LIMIT_BACKONE" xml:space="preserve">
+    <value>"Bir harp poz" düwmesi diňe bir harpy pozsun</value>
+  </data>
+  <data name="CHINESE_SIMPLIFIED_BOPOMOFO" xml:space="preserve">
+    <value>Hytaý dili, ýönekeýleşdirilen (Bopomofo) / 中文 (注音-简化字)</value>
+  </data>
+  <data name="CHINESE_SIMPLIFIED_BOPOMOFO_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hytaý dili, ýönekeý
+(Bopomofo) /
+中文
+(注音-简化字)</value>
+  </data>
+  <data name="CHINESE_SIMPLIFIED_CANGJIE5" xml:space="preserve">
+    <value>Hytaý dili, ýönekeýleşdirilen (Cangjie v5) / 中文 (仓颉五代-简化字)</value>
+  </data>
+  <data name="CHINESE_SIMPLIFIED_CANGJIE5_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hytaý dili, ýönekeý
+(Cangjie v5) /
+中文
+(仓颉五代-简化字)</value>
+  </data>
+  <data name="CHINESE_SIMPLIFIED_LUNAPINYIN" xml:space="preserve">
+    <value>Hytaý dili, ýönekeýleşdirilen (Luna Pinyin) / 中文 (朙月拼音-简化字)</value>
+  </data>
+  <data name="CHINESE_SIMPLIFIED_LUNAPINYIN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hytaý dili, ýönekeý
+(Luna Pinyin) /
+中文
+(朙月拼音-简化字)</value>
+  </data>
+  <data name="CHINESE_SIMPLIFIED_TERRAPINYIN" xml:space="preserve">
+    <value>Hytaý dili, ýönekeýleşdirilen (Terra Pinyin) / 中文 (地球拼音-简化字)</value>
+  </data>
+  <data name="CHINESE_SIMPLIFIED_TERRAPINYIN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hytaý dili, ýönekeý
+(Terra Pinyin) /
+中文
+(地球拼音-简化字)</value>
+  </data>
+  <data name="CHINESE_TAIWAN_TRADITIONAL_BOPOMOFO" xml:space="preserve">
+    <value>Hytaý dili, adaty (Taýwan) (Bopomofo) / 中文 (注音-臺灣正體)</value>
+  </data>
+  <data name="CHINESE_TAIWAN_TRADITIONAL_BOPOMOFO_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hytaý dili, adaty
+(Taýwan) (Bopomofo) /
+中文
+(注音-臺灣正體)</value>
+  </data>
+  <data name="CHINESE_TAIWAN_TRADITIONAL_LUNAPINYIN" xml:space="preserve">
+    <value>Hytaý dili, adaty (Taýwan) (Luna Pinyin) / 中文 (朙月拼音-臺灣正體)</value>
+  </data>
+  <data name="CHINESE_TAIWAN_TRADITIONAL_LUNAPINYIN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hytaý dili, adaty
+(Taýwan) (Luna Pinyin) /
+中文
+(朙月拼音-臺灣正體)</value>
+  </data>
+  <data name="CHINESE_TRADITIONAL_TAIWAN" xml:space="preserve">
+    <value>Hytaý dili, adaty (Taýwan) / 正體中文 (臺灣)</value>
+  </data>
+  <data name="CHINESE_TRADITIONAL_TAIWAN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hytaý dili, adaty
+(Taýwan) /
+正體中文
+(臺灣)</value>
+  </data>
+  <data name="CHINESE_TRADITIONAL_BOPOMOFO" xml:space="preserve">
+    <value>Hytaý dili, adaty (Bopomofo) / 中文 (注音)</value>
+  </data>
+  <data name="CHINESE_TRADITIONAL_BOPOMOFO_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hytaý dili, adaty
+(Bopomofo) /
+中文
+(注音)</value>
+  </data>
+  <data name="CHINESE_TRADITIONAL_CANGJIE5" xml:space="preserve">
+    <value>Hytaý dili, adaty (Cangjie v5) / 中文 (倉頡五代)</value>
+  </data>
+  <data name="CHINESE_TRADITIONAL_CANGJIE5_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hytaý dili, adaty
+(Cangjie v5) /
+中文
+(倉頡五代)</value>
+  </data>
+  <data name="CHINESE_TRADITIONAL_LUNAPINYIN" xml:space="preserve">
+    <value>Hytaý dili, adaty (Luna Pinyin) / 中文 (朙月拼音)</value>
+  </data>
+  <data name="CHINESE_TRADITIONAL_LUNAPINYIN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hytaý dili, adaty
+(Luna Pinyin) /
+中文
+(朙月拼音)</value>
+  </data>
+  <data name="CHINESE_TRADITIONAL_TERRAPINYIN" xml:space="preserve">
+    <value>Hytaý dili, adaty (Terra Pinyin) / 中文 (地球拼音)</value>
+  </data>
+  <data name="CHINESE_TRADITIONAL_TERRAPINYIN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Hytaý dili, adaty
+(Terra Pinyin) /
+中文
+(地球拼音)</value>
+  </data>
+  <data name="NONTOUCH_INPUT_AND_MULTIKEY_DESCRIPTION" xml:space="preserve">
+    <value>Göz bilen dolandyrmak üçin köp düwmeli saýlawyň "iň az seredilmeli wagtyny" artdyrmagy maslahat berýäris. Optikey sazlamalary awtomatik üýtgetsinmi?</value>
+  </data>
+  <data name="NONTOUCH_INPUT_AND_MULTIKEY_TITLE" xml:space="preserve">
+    <value>Göz bilen dolandyrmak üçin köp düwmeli saýlaw sazlamalary</value>
+  </data>
+  <data name="NONTOUCH_INPUT_AND_TRIGGER_DESCRIPTION" xml:space="preserve">
+    <value>Siz duýgur ekrandan başga giriş usulyna geçdiňiz, ýöne iň bolmanda bir işlediji sazlamasy entek duýgur ekrany ulanýar. Optikey işlediji sazlamalaryny awtomatik bellesinmi?</value>
+  </data>
+  <data name="NONTOUCH_INPUT_AND_TRIGGER_DIFFER_TITLE" xml:space="preserve">
+    <value>Işlediji hökmünde entek duýgur ekran saýlanan</value>
+  </data>
+  <data name="TOUCH_INPUT_AND_MULTIKEY_DESCRIPTION" xml:space="preserve">
+    <value>Duýgur ekran bilen ulanmak üçin köp düwmeli saýlawyň "iň az seredilmeli wagtyny" azaltmagy maslahat berýäris. Optikey sazlamalary awtomatik üýtgetsinmi?</value>
+  </data>
+  <data name="TOUCH_INPUT_AND_MULTIKEY_TITLE" xml:space="preserve">
+    <value>Duýgur ekran üçin köp düwmeli saýlaw sazlamalary</value>
+  </data>
+  <data name="TOUCH_INPUT_AND_TRIGGER_DESCRIPTION" xml:space="preserve">
+    <value>Optikey-i duýgur ekran bilen ulanmak isleseňiz, işlediji hökmünde duýgur ekrany saýlamagy maslahat berýäris. Optikey işlediji sazlamalaryny awtomatik bellesinmi?</value>
+  </data>
+  <data name="TOUCH_INPUT_AND_TRIGGER_DIFFER_TITLE" xml:space="preserve">
+    <value>Duýgur ekran girişi işlediji hökmünde duýgur ekrany ulanmaýar</value>
+  </data>
+  <data name="TOUCH_DOWNUP_DESCRIPTION" xml:space="preserve">
+    <value>Degmek</value>
+  </data>
+  <data name="ENGLISH_DICTIONARY" xml:space="preserve">
+    <value>Iňlis sözlügi</value>
+  </data>
+  <data name="EYETRACKER_DLL_LOCATION_LABEL" xml:space="preserve">
+    <value>Göz yzarlaýjy goşmaçasynyň DLL faýly</value>
+  </data>
+  <data name="EXTERNAL_EYETRACKER_DLL" xml:space="preserve">
+    <value>DLL goşmaçasy arkaly daşky göz yzarlaýjy</value>
+  </data>
+  <data name="EYETRACKER_DLL_NOT_FOUND" xml:space="preserve">
+    <value>Göz yzarlaýjynyň DLL faýly tapylmady</value>
+  </data>
+  <data name="EYETRACKER_DLL_NOT_VALID" xml:space="preserve">
+    <value>Göz yzarlaýjynyň DLL faýly nädogry</value>
+  </data>
+  <data name="ERROR_LOADING_INPUT_SERVICE" xml:space="preserve">
+    <value>Giriş hyzmatyny ýükläp bolmady</value>
+  </data>
+  <data name="EYETRACKER_DLL_INSTALLED_BUT_NOT_INSTANTIATED" xml:space="preserve">
+    <value>Goşmaça guruldy, ýöne Optikey ony işledip bilmedi. Jikme-jiklikler üçin žurnaly barlaň. </value>
+  </data>
+  <data name="MANAGE_ET_PLUGINS" xml:space="preserve">
+    <value>Göz yzarlaýjy üçin başga mümkinçilikleri internetde tap</value>
+  </data>
+  <data name="AVAILABLE_EYETRACKER_PLUGINS" xml:space="preserve">
+    <value>Elýeterli göz yzarlaýjy goşmaçalary</value>
+  </data>
+  <data name="INSTALLED_PLUGINS" xml:space="preserve">
+    <value>Gurlan goşmaçalar</value>
+  </data>
+  <data name="FROM_GITHUB_COLON" xml:space="preserve">
+    <value>GitHub-dan:</value>
+  </data>
+  <data name="OTHERS_COLON" xml:space="preserve">
+    <value>Başgalar:</value>
+  </data>
+  <data name="AVAILABLE_FROM_GITHUB" xml:space="preserve">
+    <value>GitHub-da elýeterli</value>
+  </data>
+  <data name="PLUGIN_SEARCH_WIZARD" xml:space="preserve">
+    <value>Goşmaça gözleýiş kömekçisi</value>
+  </data>
+  <data name="OPEN_CONTAINING_FOLDER" xml:space="preserve">
+    <value>Bukjasyny aç</value>
+  </data>
+  <data name="INSTALL" xml:space="preserve">
+    <value>Gur</value>
+  </data>
+  <data name="UPGRADE" xml:space="preserve">
+    <value>Täzele</value>
+  </data>
+  <data name="UNINSTALL" xml:space="preserve">
+    <value>Aýyr</value>
+  </data>
+  <data name="STARS" xml:space="preserve">
+    <value>ýyldyz</value>
+  </data>
+  <data name="LATEST_RELEASE_AVAILABLE" xml:space="preserve">
+    <value>Iň soňky elýeterli wersiýa</value>
+  </data>
+  <data name="VERSION_INSTALLED" xml:space="preserve">
+    <value>Gurlan wersiýa</value>
+  </data>
+  <data name="FOUND_IN" xml:space="preserve">
+    <value>tapylan ýeri</value>
+  </data>
+  <data name="ERROR_UNINSTALLING_PLUGIN" xml:space="preserve">
+    <value>Goşmaçany aýyrmakda ýalňyşlyk</value>
+  </data>
+  <data name="NO_VALID_DLL_FOUND" xml:space="preserve">
+    <value>Dogry göz yzarlaýjy goşmaçasynyň (DLL) faýly tapylmady</value>
+  </data>
+  <data name="CONFIRM_UNINSTALL" xml:space="preserve">
+    <value>Aýyrmagy tassykla</value>
+  </data>
+  <data name="ASK_CONFIRM_UNINSTALL" xml:space="preserve">
+    <value>Şu ýerdäki ähli wersiýalary aýyrmak isleýändigiňize ynamyňyz barmy:</value>
+  </data>
+  <data name="UNABLE_UNINSTALL" xml:space="preserve">
+    <value>Häzir aýryp bolmaýar. Optikey-i täzeden açyp, ýene synanyşyň.</value>
+  </data>
+  <data name="FILES_LOCKED" xml:space="preserve">
+    <value>Faýllar gulply</value>
+  </data>
+  <data name="CHANGE_EYETRACKER_CAPTION" xml:space="preserve">
+    <value>Nokatlaryň çeşmesini çalyşmalymy?</value>
+  </data>
+  <data name="CHANGE_EYETRACKER_DETAILS" xml:space="preserve">
+    <value>Täze gurlan goşmaçany ({0}) nokatlaryň çeşmesi hökmünde ulanmak isleýärsiňizmi?</value>
+  </data>
+  <data name="NO_EYETRACKER_PLUGINS" xml:space="preserve">
+    <value>Göz yzarlaýjy goşmaçalary tapylmady.
+Internet birikmäňizi barlaň we täzeden gözlemek üçin birnäçe minut garaşyň.</value>
+  </data>
+  <data name="TOBII_TRACKER_NOT_FOUND" xml:space="preserve">
+    <value>Goldanýan Tobii enjamy tapylmady. Göz yzarlaýjynyň birikdirilendigini we Tobii hyzmatynyň işleýändigini barlaň</value>
+  </data>
+  <data name="TOBII_NOT_SUPPORTED" xml:space="preserve">
+    <value>Birikdirilen Tobii göz yzarlaýjysy goldanmaýar. </value>
+  </data>
+  <data name="OTHER_TRACKER" xml:space="preserve">
+    <value>Göz yzarlaýjyňyz bu ýerde ýok bolsa ýa-da size Optikey-iň 32 bitli wersiýasy gerek bolsa, goşmaça maglumat üçin aşakdaky baglanyşyga basyň. 
+
+Gurnamagy dowam etseňiz, Optikey syçanyň ýeri arkaly dolandyrylar. Bu oňa kelle syçany ýaly başga giriş enjamlary ýa-da syçanyň ýerini gözüňiz bilen dolandyrmaga mümkinçilik berýän islendik göz yzarlaýjy bilen işlemäge mümkinçilik berýär.</value>
+  </data>
+  <data name="EYETRACKER_DEPRECATED" xml:space="preserve">
+    <value>Göz yzarlaýjyňyz indi goldanmaýar</value>
+  </data>
+  <data name="EYETRACKER_DEPRECATED_DETAILS" xml:space="preserve">
+    <value>Optikey v4 bu göz yzarlaýjyny goldamaýar. Optikey onuň ýerine syçanyň ýerini ulanar. 
+
+Köp göz yzarlaýjylary goldaýan Optikey Classic barada goşmaça maglumat üçin şu salga giriň:
+
+www.optikey.org/supported-eyetrackers</value>
+  </data>
+  <data name="TOBII_EYEX_ENGINE_NOT_FOUND" xml:space="preserve">
+    <value>Tobii Engine tapylmady. Tobii programmasyny guruň we täzeden synanyşyň.</value>
+  </data>
+  <data name="TOBII_EYEX_ENGINE_NOT_RUNNING" xml:space="preserve">
+    <value>Tobii Engine işlemeýär. Tobii programmasyny işlediň we täzeden synanyşyň.</value>
+  </data>
+  <data name="CONTINUE" xml:space="preserve">
+    <value>Dowam et</value>
+  </data>
+  <data name="PLUGIN_SECURITY_WARNING" xml:space="preserve">
+    <value>Howpsuzlyk duýduryşy</value>
+  </data>
+  <data name="PLUGIN_SECURITY_WARNING_DETAIL" xml:space="preserve">
+    <value>Goşmaçalary gurmak internetden kody ýüklemegi we işletmegi aňladýar, munuň bolsa hemişe belli bir howpy bar.
+Goşmaçalar üçünji taraplar tarapyndan berilýär we Optikey topary tarapyndan barlanmadyk. Gurmazdan öň goşmaçalaryň çeşmesini barlaň we öz pikiriňize daýanyň.</value>
+  </data>
+  <data name="PLUGIN_SECURITY_WARNING_TITLE" xml:space="preserve">
+    <value>Duýduryş</value>
+  </data>
+  <data name="PLUGIN_SECURITY_I_UNDERSTAND" xml:space="preserve">
+    <value>Düşündim</value>
+  </data>
+  <data name="GAZE_INDICATOR_INNER_COLOUR" xml:space="preserve">
+    <value>Garaýyş görkezijisiniň içki reňki</value>
+  </data>
+  <data name="GAZE_INDICATOR_OUTER_COLOUR" xml:space="preserve">
+    <value>Garaýyş görkezijisiniň daşky reňki</value>
+  </data>
+  <data name="GAZE_INDICATOR_THICKNESS" xml:space="preserve">
+    <value>Garaýyş görkezijisiniň galyňlygy</value>
+  </data>
+  <data name="GAZE_INDICATOR_OPACITY" xml:space="preserve">
+    <value>Garaýyş görkezijisiniň dykyzlygy</value>
+  </data>
+  <data name="SHOW_MAINWINDOW_IN_TASKBAR_LABEL" xml:space="preserve">
+    <value>Klawiatura penjiresini meseleler panelinde görkez</value>
+  </data>
+  <data name="MAINWINDOW_FOCUSABLE_LABEL" xml:space="preserve">
+    <value>Klawiatura penjiresiniň işjeň bolmagyna rugsat ber</value>
+  </data>
+  <data name="APPLY" xml:space="preserve">
+    <value>Ulan</value>
+  </data>
+  <data name="TURKMEN_TURKMENISTAN" xml:space="preserve">
+    <value>Türkmen dili (Türkmenistan)</value>
+  </data>
+  <data name="TURKMEN_TURKMENISTAN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Türkmen dili
+(Türkmenistan)</value>
+  </data>
+</root>

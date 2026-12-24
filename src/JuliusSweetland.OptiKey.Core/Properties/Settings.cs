@@ -2771,7 +2771,7 @@ namespace JuliusSweetland.OptiKey.Properties {
             "Key>\r\n      </keyValue>\r\n    </key>\r\n    <value>\r\n      <ticks>PT1.75S</ticks>\r\n" +
             "    </value>\r\n  </item>\r\n  <item>\r\n    <key>\r\n      <keyValue>\r\n        <functio" +
             "nKey>TurkishTurkey</functionKey>\r\n      </keyValue>\r\n    </key>\r\n    <value>\r\n  " +
-            "    <ticks>PT1.75S</ticks>\r\n    </value>\r\n  </item>\r\n  <item>\r\n    <key>\r\n      " +
+            "    <ticks>PT1.75S</ticks>\r\n    </value>\r\n  </item>\r\n  <item>\r\n    <key>\r\n      <keyValue>\r\n        <functionKey>TurkmenTurkmenistan</functionKey>\r\n      </keyValue>\r\n    </key>\r\n    <value>\r\n      <ticks>PT1.75S</ticks>\r\n    </value>\r\n  </item>\r\n  <item>\r\n    <key>\r\n      " +
             "<keyValue>\r\n        <functionKey>UkrainianUkraine</functionKey>\r\n      </keyValu" +
             "e>\r\n    </key>\r\n    <value>\r\n      <ticks>PT1.75S</ticks>\r\n    </value>\r\n  </ite" +
             "m>\r\n  <item>\r\n    <key>\r\n      <keyValue>\r\n        <functionKey>UrduPakistan</fu" +

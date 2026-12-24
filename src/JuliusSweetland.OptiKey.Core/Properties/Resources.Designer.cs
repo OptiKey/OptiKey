@@ -7070,6 +7070,27 @@ namespace JuliusSweetland.OptiKey.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Turkmen (Turkmenistan) / Türkmen dili (Türkmenistan).
+        /// </summary>
+        public static string TURKMEN_TURKMENISTAN {
+            get {
+                return ResourceManager.GetString("TURKMEN_TURKMENISTAN", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Turkmen
+        ///(Turkmenistan) /
+        ///Türkmen dili
+        ///(Türkmenistan).
+        /// </summary>
+        public static string TURKMEN_TURKMENISTAN_SPLIT_WITH_NEWLINE {
+            get {
+                return ResourceManager.GetString("TURKMEN_TURKMENISTAN_SPLIT_WITH_NEWLINE", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Type diacritic marks (accents etc) after letters:.
         /// </summary>
         public static string TYPE_DIACRITICS_AFTER_LETTERS {

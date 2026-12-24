@@ -2520,6 +2520,10 @@ namespace JuliusSweetland.OptiKey.UI.ViewModels
                     SelectLanguage(Languages.TurkishTurkey);
                     break;
 
+                case FunctionKeys.TurkmenTurkmenistan:
+                    SelectLanguage(Languages.TurkmenTurkmenistan);
+                    break;
+
                 case FunctionKeys.UkrainianUkraine:
                     SelectLanguage(Languages.UkrainianUkraine);
                     break;
