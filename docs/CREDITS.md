@@ -147,6 +147,8 @@ michaelnoonan (and any other contributors) for the [Windows Input Simulator](htt
 
 Korean dictionary "Frequency of modern Korean usage" in 2005, by "National Institute of Korean Language"
 
+Turkmen dictionary built from the [Turkmen Hunspell dictionary](https://github.com/nazartm/turkmen-spell-check-dictionary) by nazartm (Apache License 2.0, as packaged in [wooorm/dictionaries](https://github.com/wooorm/dictionaries)) and word frequencies from [Mozilla Common Voice](https://github.com/common-voice/common-voice) Turkmen sentences (CC0). Details and licence text: src/JuliusSweetland.OptiKey.Core/Dictionaries/TurkmenTurkmenistan.NOTICE.txt
+
 My wife Kate for keeping a convincing "tell me more" face on every time I talk about this too much.
 
 Thank you.

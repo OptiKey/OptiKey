@@ -570,6 +570,10 @@
       <Link>Dictionaries\TurkishTurkey.dic</Link>
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
+    <Content Include="..\JuliusSweetland.OptiKey.Core\Dictionaries\TurkmenTurkmenistan.dic">
+      <Link>Dictionaries\TurkmenTurkmenistan.dic</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
     <Content Include="..\JuliusSweetland.OptiKey.Core\Dictionaries\UkrainianUkraine.dic">
       <Link>Dictionaries\UkrainianUkraine.dic</Link>
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>

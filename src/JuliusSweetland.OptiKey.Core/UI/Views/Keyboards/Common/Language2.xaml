@@ -90,7 +90,10 @@ Copyright (c) 2022 OPTIKEY LTD (UK company number 11854839) - All Rights Reserve
                                           Text="{x:Static resx:Resources.CHINESE_TAIWAN_TRADITIONAL_LUNAPINYIN_SPLIT_WITH_NEWLINE}"
                                           SharedSizeGroup="KeyWithText"
                                           Value="{x:Static models:KeyValues.ChineseTaiwanTraditionalLunaPinyin}"/>
-                            <controls:Key Grid.Row="1" Grid.Column="4" />
+                            <controls:Key Grid.Row="1" Grid.Column="4"
+                                          Text="{x:Static resx:Resources.TURKMEN_TURKMENISTAN_SPLIT_WITH_NEWLINE}"
+                                          SharedSizeGroup="KeyWithText"
+                                          Value="{x:Static models:KeyValues.TurkmenTurkmenistanKey}"/>
                             <controls:Key Grid.Row="1" Grid.Column="5" />
                             
                             <controls:Key Grid.Row="2" Grid.Column="0" />                         
@@ -207,7 +210,10 @@ Copyright (c) 2022 OPTIKEY LTD (UK company number 11854839) - All Rights Reserve
                                           SharedSizeGroup="KeyWithText"
                                           Value="{x:Static models:KeyValues.ChineseTaiwanTraditionalLunaPinyin}"/>
 
-                                    <controls:Key Grid.Row="2" Grid.Column="0" />
+                                    <controls:Key Grid.Row="2" Grid.Column="0"
+                                                  Text="{x:Static resx:Resources.TURKMEN_TURKMENISTAN_SPLIT_WITH_NEWLINE}"
+                                                  SharedSizeGroup="KeyWithText"
+                                                  Value="{x:Static models:KeyValues.TurkmenTurkmenistanKey}"/>
                                     <controls:Key Grid.Row="2" Grid.Column="1" />
                                     <controls:Key Grid.Row="2" Grid.Column="2" />
                                     <controls:Key Grid.Row="2" Grid.Column="3" />

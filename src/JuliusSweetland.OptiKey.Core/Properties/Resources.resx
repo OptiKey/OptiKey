@@ -1763,6 +1763,15 @@ Català
 Türkçe
 (Türkiye)</value>
   </data>
+  <data name="TURKMEN_TURKMENISTAN" xml:space="preserve">
+    <value>Turkmen (Turkmenistan) / Türkmen dili (Türkmenistan)</value>
+  </data>
+  <data name="TURKMEN_TURKMENISTAN_SPLIT_WITH_NEWLINE" xml:space="preserve">
+    <value>Turkmen
+(Turkmenistan) /
+Türkmen dili
+(Türkmenistan)</value>
+  </data>
   <data name="ITALIAN_ITALY" xml:space="preserve">
     <value>Italian (Italy) / Italiano (Italia)</value>
   </data>

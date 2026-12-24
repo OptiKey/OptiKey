@@ -267,6 +267,7 @@ namespace JuliusSweetland.OptiKey.Enums
         ToggleCaseOfPreviousCharacter,
         Translation,
         TurkishTurkey,
+        TurkmenTurkmenistan,
         UkrainianUkraine,
         UrduPakistan,
         WebBrowsingKeyboard,

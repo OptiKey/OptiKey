@@ -46,6 +46,7 @@ using SlovakViews = JuliusSweetland.OptiKey.UI.Views.Keyboards.Slovak;
 using SlovenianViews = JuliusSweetland.OptiKey.UI.Views.Keyboards.Slovenian;
 using SpanishViews = JuliusSweetland.OptiKey.UI.Views.Keyboards.Spanish;
 using TurkishViews = JuliusSweetland.OptiKey.UI.Views.Keyboards.Turkish;
+using TurkmenViews = JuliusSweetland.OptiKey.UI.Views.Keyboards.Turkmen;
 using UkrainianViews = JuliusSweetland.OptiKey.UI.Views.Keyboards.Ukrainian;
 using UrduViews = JuliusSweetland.OptiKey.UI.Views.Keyboards.Urdu;
 using ViewModelKeyboards = JuliusSweetland.OptiKey.UI.ViewModels.Keyboards;
@@ -336,6 +337,9 @@ namespace JuliusSweetland.OptiKey.UI.Controls
                             ? (object)new TurkishViews.SimplifiedAlpha1 { DataContext = Keyboard }
                             : new TurkishViews.Alpha1 { DataContext = Keyboard };
                         break;
+                    case Languages.TurkmenTurkmenistan:
+                        newContent = new TurkmenViews.Alpha1 { DataContext = Keyboard };
+                        break;
                     case Languages.UkrainianUkraine:
                         newContent = new UkrainianViews.Alpha1 { DataContext = Keyboard };
                         break;
@@ -514,6 +518,9 @@ namespace JuliusSweetland.OptiKey.UI.Controls
                         newContent = Settings.Default.UseSimplifiedKeyboardLayout
                             ? (object)new TurkishViews.SimplifiedConversationAlpha1 { DataContext = Keyboard }
                             : new TurkishViews.ConversationAlpha1 { DataContext = Keyboard };
+                        break;
+                    case Languages.TurkmenTurkmenistan:
+                        newContent = new TurkmenViews.ConversationAlpha1 { DataContext = Keyboard };
                         break;
                     case Languages.UkrainianUkraine:
                         newContent = new UkrainianViews.ConversationAlpha1 { DataContext = Keyboard };
