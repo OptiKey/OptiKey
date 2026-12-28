@@ -167,15 +167,23 @@ namespace JuliusSweetland.OptiKey.Services.Suggestions
 
         public void RemoveEntry(string entry)
         {
-            foreach (var trigram in ToNGrams(entry))
-			{
-				RemoveEntryWorker(entry, trigram);
-            }
+            RemoveEntryFromHashesOf(entry, entry);
 
-			// also remove the normalized entry from the index and entries storage.
-			var normalizedEntry = entry.NormaliseAndRemoveRepeatingCharactersAndHandlePhrases(log: false);
-			RemoveEntryWorker(entry, normalizedEntry);
-			wordsIndex.Remove(normalizedEntry);
+            if (!string.IsNullOrWhiteSpace(entry) && entry.Contains(" "))
+            {
+                //Entry is a phrase - also stored under the hashes of its initials (first letter of each word)
+                RemoveEntryFromHashesOf(entry, entry.NormaliseAndRemoveRepeatingCharactersAndHandlePhrases(log: false));
+            }
+        }
+
+		private void RemoveEntryFromHashesOf(string entry, string text)
+		{
+			foreach (var ngram in ToNGrams(text))
+			{
+				RemoveEntryWorker(entry, ngram);
+			}
+
+			RemoveEntryWorker(entry, text.NormaliseAndRemoveRepeatingCharactersAndHandlePhrases(log: false));
 		}
 
 		private void RemoveEntryWorker(string entry, string hash)
@@ -183,16 +191,17 @@ namespace JuliusSweetland.OptiKey.Services.Suggestions
 			if (!string.IsNullOrWhiteSpace(hash)
 					&& entries.ContainsKey(hash))
 			{
-				var foundEntry = entries[hash].FirstOrDefault(ewuc => ewuc.Entry == entry);
+				entries[hash].RemoveWhere(ewuc => ewuc.Entry == entry);
 
-				if (foundEntry != null)
+				// Other entries can share this hash, so only stop indexing it once just n-gram metadata is left.
+				if (entries[hash].All(ewuc => ewuc is EntryMetadata))
 				{
-					entries[hash].Remove(foundEntry);
+					wordsIndex.Remove(hash);
+				}
 
-					if (!entries[hash].Any())
-					{
-						entries.Remove(hash);
-					}
+				if (!entries[hash].Any())
+				{
+					entries.Remove(hash);
 				}
 			}
 		}

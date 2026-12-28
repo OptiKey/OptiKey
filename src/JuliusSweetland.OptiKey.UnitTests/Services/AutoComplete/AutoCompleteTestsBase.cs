@@ -104,6 +104,64 @@ namespace JuliusSweetland.OptiKey.UnitTests.Services.AutoComplete
             TestGetSuggestions(root, expectedSuggestions);
         }
 
+        [Test]
+        [TestCase("people")]
+        [TestCase("hello", Description = "Repeated letter")]
+        [TestCase("banana", Description = "Repeated n-gram")]
+        [TestCase("don't", Description = "Punctuation")]
+        [TestCase("caf\u00e9", Description = "Diacritic")]
+        [TestCase("the", Description = "Hash is also an n-gram of other words")]
+        [TestCase("how are you", Description = "Phrase")]
+        [TestCase("as always bob", Description = "Phrase with repeated initials")]
+        public void RemoveEntry_removes_only_the_given_entry(string entry)
+        {
+            var otherEntries = new[] { "helo", "hay", "aab", "ab", "other", "these", "home and dry" };
+            foreach (var word in otherEntries.Concat(new[] { entry }))
+            {
+                autoComplete.AddEntry(word, new DictionaryEntry(word));
+            }
+
+            autoComplete.RemoveEntry(entry);
+
+            Assert.That(GetStoredWords(), Is.EquivalentTo(otherEntries));
+        }
+
+        [Test]
+        public void RemoveEntry_keeps_entries_which_differ_only_by_case_or_diacritics()
+        {
+            foreach (var word in new[] { "polish", "Polish", "resume", "r\u00e9sum\u00e9" })
+            {
+                autoComplete.AddEntry(word, new DictionaryEntry(word));
+            }
+
+            autoComplete.RemoveEntry("polish");
+            autoComplete.RemoveEntry("resume");
+
+            Assert.That(GetStoredWords(), Is.EquivalentTo(new[] { "Polish", "r\u00e9sum\u00e9" }));
+        }
+
+        [Test]
+        public void RemoveEntry_ensures_a_phrase_is_no_longer_suggested_by_its_text_or_its_initials()
+        {
+            ConfigureProviderForPhrases();
+
+            autoComplete.RemoveEntry("how are you");
+
+            Assert.That(autoComplete.GetSuggestions("how"), Has.No.Member("how are you"));
+            Assert.That(autoComplete.GetSuggestions("hay"), Has.No.Member("how are you"));
+            Assert.That(autoComplete.GetSuggestions("hay"), Has.Member("hay"));
+        }
+
+        [Test]
+        public void Entry_can_be_added_again_after_RemoveEntry()
+        {
+            autoComplete.AddEntry("hello", new DictionaryEntry("hello"));
+            autoComplete.RemoveEntry("hello");
+            autoComplete.AddEntry("hello", new DictionaryEntry("hello"));
+
+            Assert.That(GetStoredWords(), Is.EquivalentTo(new[] { "hello" }));
+            Assert.That(autoComplete.GetSuggestions("hel"), Is.EqualTo(new[] { "hello" }));
+        }
 
         protected abstract IManagedSuggestions CreateAutoComplete();
 		protected abstract object[] GetTestCases();
@@ -139,6 +197,19 @@ namespace JuliusSweetland.OptiKey.UnitTests.Services.AutoComplete
                 var word = entries[index];
                 autoComplete.AddEntry(word, new DictionaryEntry(word, 100 - index));
             }
+        }
+
+        /// <summary>
+        /// The words DictionaryService lists and saves, read from the provider in the same way.
+        /// </summary>
+        private IEnumerable<string> GetStoredWords()
+        {
+            return autoComplete.GetWordsHashes()
+                .SelectMany(hash => autoComplete.GetEntries()[hash])
+                .Where(entry => !(entry is NGramAutoComplete.EntryMetadata))
+                .Select(entry => entry.Entry)
+                .Distinct()
+                .ToList();
         }
 
         private void ExpectEmpty(string root)

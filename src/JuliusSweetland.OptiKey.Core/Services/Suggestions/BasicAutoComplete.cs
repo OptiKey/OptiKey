@@ -92,12 +92,15 @@ namespace JuliusSweetland.OptiKey.Services.Suggestions
 
         public void RemoveEntry(string entry)
         {
-            var autoCompleteHash = entry.Normalise(log: false);
-            RemoveEntryWorker(entry, autoCompleteHash);
+            //Remove from the hashes under which AddEntry stored the entry
+            RemoveEntryWorker(entry, entry.Normalise(log: false));
 
-            var normalizedHash = entry.NormaliseAndRemoveRepeatingCharactersAndHandlePhrases(false);
-            RemoveEntryWorker(entry, autoCompleteHash);
-            wordsIndex.Remove(normalizedHash);
+            if (!string.IsNullOrWhiteSpace(entry) && entry.Contains(" "))
+            {
+                //Entry is a phrase - also stored under the first letter of each word
+                var phraseAutoCompleteHash = entry.NormaliseAndRemoveRepeatingCharactersAndHandlePhrases(log: false);
+                RemoveEntryWorker(entry, phraseAutoCompleteHash.Normalise(log: false));
+            }
         }
 
         private void RemoveEntryWorker(string entry, string hash)
@@ -105,16 +108,13 @@ namespace JuliusSweetland.OptiKey.Services.Suggestions
             if (!string.IsNullOrWhiteSpace(hash)
                     && entries.ContainsKey(hash))
             {
-                var foundEntryForAutoComplete = entries[hash].FirstOrDefault(ewuc => ewuc.Entry == entry);
+                entries[hash].RemoveWhere(ewuc => ewuc.Entry == entry);
 
-                if (foundEntryForAutoComplete != null)
+                //Other entries can share this hash, so only stop indexing it once it is empty
+                if (!entries[hash].Any())
                 {
-                    entries[hash].Remove(foundEntryForAutoComplete);
-
-                    if (!entries[hash].Any())
-                    {
-                        entries.Remove(hash);
-                    }
+                    entries.Remove(hash);
+                    wordsIndex.Remove(hash);
                 }
             }
         }
