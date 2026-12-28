@@ -439,20 +439,10 @@ namespace JuliusSweetland.OptiKey.Services
                 && !string.IsNullOrWhiteSpace(entry)
                 && ExistsInDictionary(entry))
             {
-                var hash = entry.NormaliseAndRemoveRepeatingCharactersAndHandlePhrases(log: false);
-                if (!string.IsNullOrWhiteSpace(hash)
-                    && entries.ContainsKey(hash))
-                {
-                    var foundEntry = entries[hash].FirstOrDefault(ewuc => ewuc.Entry == entry);
+                Log.DebugFormat("Removing entry '{0}' from dictionary", entry);
 
-                    if (foundEntry != null)
-                    {
-                        Log.DebugFormat("Removing entry '{0}' from dictionary", entry);
-
-                        //Also remove from entries for auto complete
-                        managedSuggestions.RemoveEntry(entry);
-                    }
-                }
+                //How entries are hashed depends on the suggestion method, so leave finding the entry to it
+                managedSuggestions.RemoveEntry(entry);
             }
         }
 
